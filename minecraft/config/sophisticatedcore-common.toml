@@ -1,0 +1,6 @@
+
+#Common Settings
+[common]
+	#Item registry IDs to disable in recipes and creative tabs
+	disabledItems = []
+

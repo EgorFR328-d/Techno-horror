@@ -1,0 +1,12 @@
+
+#Explosion damage to Minecraft blocks in worlds hosted by this installation.
+#Use true or false to override a rule in every world, or "world" to keep the value in serverconfig/mhwarfare-server.toml.
+#Windows use their own shatter rules.
+[fp1_impact]
+	#Allow small drones, Baba Yaga drops, mortar shells, grenades and mines to break nearby blocks.
+	#World default: false.
+	smallDronesAndShellsBlockDestruction = "world"
+	#Allow large drones, missiles, heavy bombs and heavy vehicle explosions to damage terrain.
+	#World default: true.
+	blockDestruction = "world"
+

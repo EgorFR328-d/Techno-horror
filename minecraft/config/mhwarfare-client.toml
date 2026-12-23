@@ -1,0 +1,65 @@
+
+#MH Warfare client-only visual and diagnostic settings.
+[visuals]
+	#Short depth-based explosion light and heat refraction.
+	explosionLighting = true
+	#Temporary OpenAL hearing low-pass. Known Sound Physics/filter owners keep their own filter; gain/ringing still apply.
+	blastAudioLowpass = true
+	#Nearby blast hearing/visual feedback. Zero disables; no gameplay damage.
+	#Range: 0.0 ~ 1.0
+	blastConcussionIntensity = 1.0
+	#Enable rotor wash, dust, water spray and fixed-wing landing dust.
+	flightParticles = true
+	#Multiplier for procedural FPV vibration. Set to 0 to disable.
+	#Range: 0.0 ~ 2.0
+	cameraShakeIntensity = 1.0
+
+[bodycam]
+	#Camera and player animations in first and third person.
+	enabled = true
+	#Hand response to turning in percent. Independent of mouse sensitivity.
+	#Range: 0 ~ 200
+	handSensitivity = 100
+	#Maximum hand offset in percent. 100 allows 5 degrees sideways and 3 vertically.
+	#Range: 0 ~ 150
+	handLimit = 100
+	#Camera, walking, landing and impulse animation intensity in percent.
+	#Range: 0 ~ 150
+	motion = 100
+	#Idle framing towards the screen center in percent.
+	#Range: 0 ~ 50
+	center = 22
+	#Fold the held model back near solid blocks.
+	collision = true
+	#Obstacle response distance in percent.
+	#Range: 65 ~ 125
+	wallRange = 100
+	#Hold Q or E to lean with a handheld weapon in either view.
+	lean = true
+	#Side movement and tilt in percent.
+	#Range: 30 ~ 120
+	leanAmount = 100
+
+[video]
+	#HIGH_ALTITUDE keeps loaded terrain visible below high cameras. STANDARD uses vanilla vertical culling/fog/projection. Does not increase server chunk radius.
+	#Allowed Values: STANDARD, HIGH_ALTITUDE
+	altitudeView = "HIGH_ALTITUDE"
+	#Enable HDR lighting, bloom and filtered shadows in the equipment menu. Disable for a simpler, lower-cost animated scene.
+	equipmentMenuShaders = true
+	#Own-listener explosion presentation: Classic, Exp New, or a supported installed provider. Damage remains server-owned.
+	#Allowed Values: MH_WARFARE, MH_WARFARE_EXP_NEW, EXPLOSION_OVERHAUL
+	explosionVariant = "MH_WARFARE_EXP_NEW"
+	#Use static low-contrast interference without RF frame displacement or animated breakup. Presentation only.
+	reducedSignalFlashing = false
+	#Amount of bounded horizontal analogue receiver distortion. Ignored when reducedSignalFlashing is enabled.
+	#Range: 0.0 ~ 1.0
+	analogDistortionStrength = 1.0
+
+[remote_view]
+	#Invisible client cache margin around the streamed window.
+	#This does not increase server view distance.
+	#Range: 0 ~ 4
+	cacheGuardRings = 2
+	#Write detailed Remote View diagnostics to latest.log.
+	verboseLogging = false
+
