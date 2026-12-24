@@ -4,7 +4,7 @@
 	description: ["Создавай независимые производственные ветки. Начни с базовой инфраструктуры, затем развивай электричество, переработку и автоматизацию."]
 	filename: "02_power"
 	group: ""
-	icon: "superbwarfare:battery"
+	icon: "minecraft:furnace"
 	id: "0000000000004001"
 	order_index: 1
 	quest_links: [ ]
