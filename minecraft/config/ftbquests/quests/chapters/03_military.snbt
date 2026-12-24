@@ -13,7 +13,7 @@
 			dependencies: ["0000000000001000"]
 			description: ["Скрафти компас и подготовься отмечать найденные объекты на карте."]
 			id: "000000000000100E"
-			icon: "superbwarfare:steel_block"
+			icon: "minecraft:compass"
 			rewards: [{ id: "000000000000300E" type: "xp" xp: 5 }]
 			tasks: [{ id: "000000000000200E" item: "minecraft:compass" only_from_crafting: true type: "item" }]
 			title: "Подготовка к разведке"
@@ -24,7 +24,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Собери 16 факелов и 8 приготовленных единиц еды для продолжительной вылазки."]
 			id: "000000000000100F"
-			icon: "superbwarfare:large_motor"
+			icon: "minecraft:torch"
 			rewards: [{ id: "000000000000300F" type: "xp" xp: 5 }]
 			tasks: [
 				{ count: 16L id: "000000000000200F" item: "minecraft:torch" type: "item" }
@@ -38,7 +38,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Скрафти железную кирку для вскрытия и разбора препятствий."]
 			id: "0000000000001010"
-			icon: "superbwarfare:medium_armament_module"
+			icon: "minecraft:iron_pickaxe"
 			rewards: [{ id: "0000000000003010" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002010" item: { Count: 1 id: "minecraft:iron_pickaxe" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Инструменты штурмовой группы"
@@ -49,7 +49,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Скрафти железный меч и подготовься к столкновениям на территории объекта."]
 			id: "0000000000001011"
-			icon: "superbwarfare:ammo_box"
+			icon: "minecraft:iron_sword"
 			rewards: [{ id: "0000000000003011" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002011" item: { Count: 1 id: "minecraft:iron_sword" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Боевой комплект"
@@ -60,7 +60,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Найди любое базовое оружие TaCZ в военном хранилище или другом источнике добычи, затем отметь выполнение вручную."]
 			id: "0000000000001012"
-			icon: "superbwarfare:vehicle_key"
+			icon: "superbwarfare:ak_12"
 			rewards: [{ id: "0000000000003012" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002012" type: "checkmark" }]
 			title: "Найденное вооружение"
@@ -71,7 +71,7 @@
 			dependencies: ["0000000000001012"]
 			description: ["Найди или подготовь 32 единицы боеприпасов TaCZ."]
 			id: "0000000000001013"
-			icon: "superbwarfare:vehicle_assembling_table"
+			icon: "tacz:ammo"
 			rewards: [{ id: "0000000000003013" type: "xp" xp: 5 }]
 			tasks: [{ count: 32L id: "0000000000002013" item: "tacz:ammo" type: "item" }]
 			title: "Боеприпасы к оружию"
@@ -82,7 +82,7 @@
 			dependencies: ["0000000000001010"]
 			description: ["Вернись с военной вылазки с 8 железными слитками для ремонта и обустройства опорного пункта."]
 			id: "0000000000001014"
-			icon: "superbwarfare:steel_block"
+			icon: "minecraft:iron_ingot"
 			rewards: [{ id: "0000000000003014" type: "xp" xp: 15 }]
 			tasks: [{ count: 8L id: "0000000000002014" item: "minecraft:iron_ingot" type: "item" }]
 			title: "Трофейный запас"
@@ -94,7 +94,7 @@
 			dependencies: ["0000000000001014"]
 			description: ["Собери 16 железных слитков и 8 красной пыли для обустройства временного опорного пункта."]
 			id: "0000000000001086"
-			icon: "superbwarfare:large_motor"
+			icon: "minecraft:iron_ingot"
 			rewards: [{ id: "0000000000003086" type: "xp" xp: 15 }]
 			tasks: [
 				{ count: 16L id: "0000000000002089" item: "minecraft:iron_ingot" type: "item" }
@@ -108,7 +108,7 @@
 			dependencies: ["0000000000001013"]
 			description: ["Подготовь резерв боеприпасов перед повторной вылазкой. Задача засчитывается вручную после пополнения боекомплекта."]
 			id: "0000000000001087"
-			icon: "superbwarfare:medium_armament_module"
+			icon: "superbwarfare:ammo_box"
 			rewards: [{ id: "0000000000003087" type: "xp" xp: 15 }]
 			tasks: [{ id: "000000000000208B" type: "checkmark" }]
 			title: "Резерв боеприпасов"
