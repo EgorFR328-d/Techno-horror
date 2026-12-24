@@ -12,9 +12,9 @@
     {
       dependencies: ["0000000000001000"]
       description: ["Убей 10 обычных зомби. Избегай затяжного боя без укрытия и запасного оружия."]
-      id: "0000000000001030"
-      rewards: [{ id: "0000000000003030" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002030" entity: "minecraft:zombie" type: "kill" value: 10L }]
+      id: "0000000000001015"
+      rewards: [{ id: "0000000000003015" type: "xp" xp: 5 }]
+      tasks: [{ id: "0000000000002015" entity: "minecraft:zombie" type: "kill" value: 10L }]
       title: "Первый контакт"
       x: 0.0d
       y: 0.0d
@@ -22,9 +22,9 @@
     {
       dependencies: ["0000000000001015"]
       description: ["Собери 16 единиц гнилой плоти для изучения и дальнейшего использования."]
-      id: "0000000000001031"
-      rewards: [{ id: "0000000000003031" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002031" item: "minecraft:rotten_flesh" type: "item" count: 16L  }]
+      id: "0000000000001016"
+      rewards: [{ id: "0000000000003016" type: "xp" xp: 5 }]
+      tasks: [{ id: "0000000000002016" item: "minecraft:rotten_flesh" type: "item" count: 16L  }]
       title: "Сбор заражённых останков"
       x: -4.0d
       y: 2.0d
@@ -32,9 +32,9 @@
     {
       dependencies: ["0000000000001015"]
       description: ["Скрафти железный нагрудник для защиты во время вылазок."]
-      id: "0000000000001032"
-      rewards: [{ id: "0000000000003032" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002032" item: "minecraft:iron_chestplate" type: "item"  only_from_crafting: true }]
+      id: "0000000000001017"
+      rewards: [{ id: "0000000000003017" type: "xp" xp: 5 }]
+      tasks: [{ id: "0000000000002017" item: "minecraft:iron_chestplate" type: "item"  only_from_crafting: true }]
       title: "Защита от укусов"
       x: 0.0d
       y: 2.0d
@@ -42,19 +42,19 @@
     {
       dependencies: ["0000000000001015"]
       description: ["Убей 5 пауков и собери материалы для более опасных ночных вылазок."]
-      id: "0000000000001033"
-      rewards: [{ id: "0000000000003033" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002033" entity: "minecraft:spider" type: "kill" value: 5L }]
+      id: "0000000000001018"
+      rewards: [{ id: "0000000000003018" type: "xp" xp: 5 }]
+      tasks: [{ id: "0000000000002018" entity: "minecraft:spider" type: "kill" value: 5L }]
       title: "Ночная угроза"
       x: 4.0d
       y: 2.0d
     }
     {
       dependencies: ["0000000000001016"]
-      description: ["Собери 8 бутылок и 8 единиц бумаги для маркировки и хранения исследовательских образцов."]
-      id: "0000000000001034"
-      rewards: [{ id: "0000000000003034" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002034" item: "minecraft:glass_bottle" type: "item" count: 8L  }]
+      description: ["Собери 8 бутылок для маркировки и хранения исследовательских образцов."]
+      id: "0000000000001019"
+      rewards: [{ id: "0000000000003019" type: "xp" xp: 5 }]
+      tasks: [{ id: "0000000000002019" item: "minecraft:glass_bottle" type: "item" count: 8L  }]
       title: "Карантинный запас"
       x: -4.0d
       y: 4.0d
@@ -62,19 +62,19 @@
     {
       dependencies: ["0000000000001018"]
       description: ["Доберись до Нижнего мира. Используй портал как проверку готовности к экспедициям в особо опасные области."]
-      id: "0000000000001035"
-      rewards: [{ id: "0000000000003035" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002035" dimension: "minecraft:the_nether" type: "dimension" }]
+      id: "000000000000101A"
+      rewards: [{ id: "000000000000301A" type: "xp" xp: 5 }]
+      tasks: [{ id: "000000000000201A" dimension: "minecraft:the_nether" type: "dimension" }]
       title: "Опасная зона"
       x: 0.0d
       y: 4.0d
     }
     {
       dependencies: ["000000000000101A"]
-      description: ["Найди 4 стержня ифрита в Нижнем мире для создания продвинутых исследовательских и защитных средств."]
-      id: "0000000000001036"
-      rewards: [{ id: "0000000000003036" type: "xp" xp: 15 }]
-      tasks: [{ id: "0000000000002036" item: "minecraft:blaze_rod" type: "item" count: 4L  }]
+      description: ["Найди 4 стержня ифрита в Нижнем мире для создания продвинутых средств."]
+      id: "000000000000101B"
+      rewards: [{ id: "000000000000301B" type: "xp" xp: 15 }]
+      tasks: [{ id: "000000000000201B" item: "minecraft:blaze_rod" type: "item" count: 4L  }]
       title: "Материалы для исследования"
       x: 0.0d
       y: 6.0d
