@@ -44,7 +44,7 @@
       description: ["Скрафти камеру SecurityCraft для контроля подходов к базе."]
       id: "000000000000101F"
       rewards: [{ id: "000000000000301F" type: "xp" xp: 5 }]
-      tasks: [{ id: "000000000000201F" item: "securitycraft:camera" type: "item"  only_from_crafting: true }]
+      tasks: [{ id: "000000000000201F" item: "securitycraft:security_camera" type: "item"  only_from_crafting: true }]
       title: "Камера наблюдения"
       x: 4.0d
       y: 2.0d
