@@ -12,9 +12,9 @@
     {
       dependencies: ["0000000000001000"]
       description: ["Скрафти 2 железные двери для защиты основных входов."]
-      id: "0000000000001040"
-      rewards: [{ id: "0000000000003040" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002040" item: "minecraft:iron_door" type: "item" count: 2L only_from_crafting: true }]
+      id: "000000000000101C"
+      rewards: [{ id: "000000000000301C" type: "xp" xp: 5 }]
+      tasks: [{ id: "000000000000201C" item: "minecraft:iron_door" type: "item" count: 2L only_from_crafting: true }]
       title: "Укреплённый вход"
       x: 0.0d
       y: 0.0d
@@ -22,19 +22,19 @@
     {
       dependencies: ["000000000000101C"]
       description: ["Скрафти 2 наблюдателя и используй их для обнаружения изменений в периметре."]
-      id: "0000000000001041"
-      rewards: [{ id: "0000000000003041" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002041" item: "minecraft:observer" type: "item" count: 2L only_from_crafting: true }]
+      id: "000000000000101D"
+      rewards: [{ id: "000000000000301D" type: "xp" xp: 5 }]
+      tasks: [{ id: "000000000000201D" item: "minecraft:observer" type: "item" count: 2L only_from_crafting: true }]
       title: "Сигнализация"
       x: -4.0d
       y: 2.0d
     }
     {
       dependencies: ["000000000000101C"]
-      description: ["Скрафти 2 рычага и 2 кнопки для организации контролируемого доступа."]
-      id: "0000000000001042"
-      rewards: [{ id: "0000000000003042" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002042" item: "minecraft:lever" type: "item" count: 2L only_from_crafting: true }]
+      description: ["Скрафти 2 рычага для организации контролируемого доступа."]
+      id: "000000000000101E"
+      rewards: [{ id: "000000000000301E" type: "xp" xp: 5 }]
+      tasks: [{ id: "000000000000201E" item: "minecraft:lever" type: "item" count: 2L only_from_crafting: true }]
       title: "Система доступа"
       x: 0.0d
       y: 2.0d
@@ -42,9 +42,9 @@
     {
       dependencies: ["000000000000101C"]
       description: ["Скрафти камеру SecurityCraft для контроля подходов к базе."]
-      id: "0000000000001043"
-      rewards: [{ id: "0000000000003043" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002043" item: "securitycraft:camera" type: "item"  only_from_crafting: true }]
+      id: "000000000000101F"
+      rewards: [{ id: "000000000000301F" type: "xp" xp: 5 }]
+      tasks: [{ id: "000000000000201F" item: "securitycraft:camera" type: "item"  only_from_crafting: true }]
       title: "Камера наблюдения"
       x: 4.0d
       y: 2.0d
@@ -52,9 +52,9 @@
     {
       dependencies: ["000000000000101F"]
       description: ["Скрафти компьютер CC: Tweaked и используй его как управляющий узел."]
-      id: "0000000000001044"
-      rewards: [{ id: "0000000000003044" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002044" item: "computercraft:computer_normal" type: "item"  only_from_crafting: true }]
+      id: "0000000000001020"
+      rewards: [{ id: "0000000000003020" type: "xp" xp: 5 }]
+      tasks: [{ id: "0000000000002020" item: "computercraft:computer_normal" type: "item"  only_from_crafting: true }]
       title: "Компьютер охраны"
       x: 4.0d
       y: 4.0d
@@ -62,9 +62,9 @@
     {
       dependencies: ["000000000000101F"]
       description: ["Скрафти воздушный компрессор PneumaticCraft для питания автоматических механизмов."]
-      id: "0000000000001045"
-      rewards: [{ id: "0000000000003045" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002045" item: "pneumaticcraft:air_compressor" type: "item"  only_from_crafting: true }]
+      id: "0000000000001021"
+      rewards: [{ id: "0000000000003021" type: "xp" xp: 5 }]
+      tasks: [{ id: "0000000000002021" item: "pneumaticcraft:air_compressor" type: "item"  only_from_crafting: true }]
       title: "Пневматический привод"
       x: 8.0d
       y: 4.0d
@@ -72,9 +72,9 @@
     {
       dependencies: ["000000000000101C"]
       description: ["Скрафти 4 сундука для раздельного хранения боеприпасов, еды и технических материалов."]
-      id: "0000000000001046"
-      rewards: [{ id: "0000000000003046" type: "xp" xp: 15 }]
-      tasks: [{ id: "0000000000002046" item: "minecraft:chest" type: "item" count: 4L only_from_crafting: true }]
+      id: "0000000000001022"
+      rewards: [{ id: "0000000000003022" type: "xp" xp: 15 }]
+      tasks: [{ id: "0000000000002022" item: "minecraft:chest" type: "item" count: 4L only_from_crafting: true }]
       title: "Резервные хранилища"
       x: -4.0d
       y: 4.0d
