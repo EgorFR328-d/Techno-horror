@@ -1,5 +1,13 @@
 {
   "bookGuiScale": 0,
   "clickedVisualize": false,
-  "bookData": {}
+  "bookData": {
+    "superbwarfare:superb_warfare_manual": {
+      "viewedEntries": [
+        "superbwarfare:vehicle/control"
+      ],
+      "bookmarks": [],
+      "completedManualQuests": []
+    }
+  }
 }

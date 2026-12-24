@@ -11,15 +11,21 @@
     },
     "done": true
   },
-  "tacz:root": {
-    "criteria": {
-      "auto": "2026-12-24 12:09:25 +0900"
-    },
-    "done": true
-  },
   "cold_sweat:root": {
     "criteria": {
       "requirement": "2026-12-24 12:09:21 +0900"
+    },
+    "done": true
+  },
+  "superbwarfare:main/root": {
+    "criteria": {
+      "0": "2026-12-24 12:09:21 +0900"
+    },
+    "done": true
+  },
+  "tacz:root": {
+    "criteria": {
+      "auto": "2026-12-24 12:09:25 +0900"
     },
     "done": true
   },
@@ -29,9 +35,21 @@
     },
     "done": false
   },
-  "superbwarfare:main/root": {
+  "superbwarfare:main/physics_excalibur": {
     "criteria": {
-      "0": "2026-12-24 12:09:21 +0900"
+      "0": "2026-12-24 12:16:06 +0900"
+    },
+    "done": true
+  },
+  "superbwarfare:main/super_container": {
+    "criteria": {
+      "0": "2026-12-24 12:16:01 +0900"
+    },
+    "done": true
+  },
+  "man:feelingwatched": {
+    "criteria": {
+      "feelingwatched_0": "2026-12-24 12:17:52 +0900"
     },
     "done": true
   },
