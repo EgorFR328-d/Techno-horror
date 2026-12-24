@@ -1,0 +1,39 @@
+{
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-24 12:09:21 +0900"
+    },
+    "done": true
+  },
+  "mekanism:root": {
+    "criteria": {
+      "automatic": "2026-12-24 12:09:21 +0900"
+    },
+    "done": true
+  },
+  "tacz:root": {
+    "criteria": {
+      "auto": "2026-12-24 12:09:25 +0900"
+    },
+    "done": true
+  },
+  "cold_sweat:root": {
+    "criteria": {
+      "requirement": "2026-12-24 12:09:21 +0900"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:plains": "2026-12-24 12:09:25 +0900"
+    },
+    "done": false
+  },
+  "superbwarfare:main/root": {
+    "criteria": {
+      "0": "2026-12-24 12:09:21 +0900"
+    },
+    "done": true
+  },
+  "DataVersion": 3465
+}

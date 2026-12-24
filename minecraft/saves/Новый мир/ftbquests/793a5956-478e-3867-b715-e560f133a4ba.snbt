@@ -1,0 +1,14 @@
+{
+	version: 1
+	uuid: "793a5956478e3867b715e560f133a4ba"
+	name: "EgorFR328#793a5956"
+	lock: false
+	rewards_blocked: false
+	task_progress: { }
+	started: { }
+	completed: { }
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}
