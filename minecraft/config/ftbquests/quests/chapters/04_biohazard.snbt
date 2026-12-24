@@ -86,6 +86,46 @@
 			x: 0.0d
 			y: 6.0d
 		}
+
+		{
+			dependencies: ["0000000000001017"]
+			description: ["Убей 20 зомби. Используй броню и не допускай окружения."]
+			id: "0000000000001089"
+			icon: "minecraft:rotten_flesh"
+			rewards: [{ id: "0000000000003089" type: "xp" xp: 15 }]
+			tasks: [{ entity: "minecraft:zombie" id: "000000000000208D" type: "kill" value: 20L }]
+			title: "Усиление заражения"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000001019"]
+			description: ["Собери 16 паучьих глаз и 16 костей для дальнейших исследований и приготовления расходных средств."]
+			id: "000000000000108A"
+			icon: "minecraft:spider_eye"
+			rewards: [{ id: "000000000000308A" type: "xp" xp: 10 }]
+			tasks: [
+				{ count: 16L id: "000000000000208E" item: "minecraft:spider_eye" type: "item" }
+				{ count: 16L id: "000000000000208F" item: "minecraft:bone" type: "item" }
+			]
+			title: "Образцы и реагенты"
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000000101B"]
+			description: ["Добудь 8 светопыли и 4 магмовых крема в Нижнем мире. Работай быстро и заранее подготовь путь отхода."]
+			id: "000000000000108B"
+			icon: "minecraft:glowstone_dust"
+			rewards: [{ id: "000000000000308B" type: "xp" xp: 20 }]
+			tasks: [
+				{ count: 8L id: "0000000000002090" item: "minecraft:glowstone_dust" type: "item" }
+				{ count: 4L id: "0000000000002091" item: "minecraft:magma_cream" type: "item" }
+			]
+			title: "Материалы из заражённой зоны"
+			x: 0.0d
+			y: 8.0d
+		}
 	]
 	title: "Биологическая угроза"
 }
