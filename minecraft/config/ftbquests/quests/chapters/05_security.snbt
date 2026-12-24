@@ -46,7 +46,7 @@
 			dependencies: ["000000000000101C"]
 			description: ["Скрафти камеру SecurityCraft для контроля подходов к базе."]
 			id: "000000000000101F"
-			icon: "securitycraft:security_camera"
+			icon: "minecraft:spyglass"
 			rewards: [{ id: "000000000000301F" type: "xp" xp: 5 }]
 			tasks: [{ id: "000000000000201F" item: "securitycraft:security_camera" only_from_crafting: true type: "item" }]
 			title: "Камера наблюдения"
@@ -90,7 +90,7 @@
 			dependencies: ["000000000000101F"]
 			description: ["Скрафти монитор камер SecurityCraft, чтобы просматривать изображение с установленных камер."]
 			id: "0000000000001030"
-			icon: "securitycraft:camera_monitor"
+			icon: "minecraft:map"
 			rewards: [{ id: "0000000000003030" type: "xp" xp: 10 }]
 			tasks: [{ id: "0000000000002030" item: "securitycraft:camera_monitor" only_from_crafting: true type: "item" }]
 			title: "Пульт видеонаблюдения"
@@ -101,7 +101,7 @@
 			dependencies: ["000000000000101C"]
 			description: ["Скрафти кодовую панель и настрой защищённый вход с паролем."]
 			id: "0000000000001031"
-			icon: "securitycraft:keypad"
+			icon: "minecraft:tripwire_hook"
 			rewards: [{ id: "0000000000003031" type: "xp" xp: 10 }]
 			tasks: [{ id: "0000000000002031" item: "securitycraft:keypad" only_from_crafting: true type: "item" }]
 			title: "Кодовый доступ"
@@ -112,7 +112,7 @@
 			dependencies: ["0000000000001031"]
 			description: ["Скрафти ретинальный сканер для организации доступа по биометрической проверке."]
 			id: "0000000000001032"
-			icon: "securitycraft:retinal_scanner"
+			icon: "minecraft:ender_eye"
 			rewards: [{ id: "0000000000003032" type: "xp" xp: 15 }]
 			tasks: [{ id: "0000000000002032" item: "securitycraft:retinal_scanner" only_from_crafting: true type: "item" }]
 			title: "Биометрическая защита"
@@ -123,7 +123,7 @@
 			dependencies: ["000000000000101D"]
 			description: ["Скрафти сканер инвентаря для проверки предметов при прохождении через защищённый коридор."]
 			id: "0000000000001033"
-			icon: "securitycraft:inventory_scanner"
+			icon: "minecraft:compass"
 			rewards: [{ id: "0000000000003033" type: "xp" xp: 10 }]
 			tasks: [{ id: "0000000000002033" item: "securitycraft:inventory_scanner" only_from_crafting: true type: "item" }]
 			title: "Контроль содержимого"
@@ -134,7 +134,7 @@
 			dependencies: ["000000000000101D"]
 			description: ["Скрафти лазерный блок и создай защищённый периметр с обнаружением нарушителей."]
 			id: "0000000000001034"
-			icon: "securitycraft:laser_block"
+			icon: "minecraft:redstone"
 			rewards: [{ id: "0000000000003034" type: "xp" xp: 10 }]
 			tasks: [{ id: "0000000000002034" item: "securitycraft:laser_block" only_from_crafting: true type: "item" }]
 			title: "Лазерный периметр"
@@ -145,7 +145,7 @@
 			dependencies: ["0000000000001034"]
 			description: ["Скрафти сирену тревоги для оповещения о проникновении на территорию."]
 			id: "0000000000001035"
-			icon: "securitycraft:alarm"
+			icon: "minecraft:bell"
 			rewards: [{ id: "0000000000003035" type: "xp" xp: 10 }]
 			tasks: [{ id: "0000000000002035" item: "securitycraft:alarm" only_from_crafting: true type: "item" }]
 			title: "Система оповещения"
@@ -156,7 +156,7 @@
 			dependencies: ["000000000000101F"]
 			description: ["Скрафти переносной радар для обнаружения игроков поблизости во время вылазок."]
 			id: "0000000000001036"
-			icon: "securitycraft:portable_radar"
+			icon: "minecraft:compass"
 			rewards: [{ id: "0000000000003036" type: "xp" xp: 10 }]
 			tasks: [{ id: "0000000000002036" item: "securitycraft:portable_radar" only_from_crafting: true type: "item" }]
 			title: "Переносной радар"
@@ -167,7 +167,7 @@
 			dependencies: ["0000000000001034"]
 			description: ["Скрафти автоматическую турель SecurityCraft для защиты периметра."]
 			id: "0000000000001037"
-			icon: "securitycraft:sentry"
+			icon: "minecraft:dispenser"
 			rewards: [{ id: "0000000000003037" type: "xp" xp: 15 }]
 			tasks: [{ id: "0000000000002037" item: "securitycraft:sentry" only_from_crafting: true type: "item" }]
 			title: "Автоматическая турель"
