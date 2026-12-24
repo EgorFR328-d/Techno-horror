@@ -1,0 +1,100 @@
+{
+ default_hide_dependency_lines: false
+ default_quest_shape: "circle"
+ description: ["Готовь дальние вылазки, исследуй опасные измерения и возвращайся с ресурсами. Цели разделены на самостоятельные направления: навигация, снабжение и разведка."]
+ filename: "09_expeditions"
+ group: ""
+ icon: "minecraft:map"
+ id: "0000000000004008"
+ order_index: 8
+ quest_links: [ ]
+ quests: [
+  {
+   dependencies: ["0000000000001000"]
+   description: ["Скрафти карту и подготовь средство для фиксации исследованных территорий."]
+   id: "0000000000001050"
+   icon: "minecraft:map"
+   rewards: [{ id: "0000000000003050" type: "xp" xp: 10 }]
+   tasks: [{ id: "0000000000002050" item: "minecraft:map" only_from_crafting: true type: "item" }]
+   title: "Картографическая подготовка"
+   x: 0.0d
+   y: 0.0d
+  }
+  {
+   dependencies: ["0000000000001050"]
+   description: ["Подготовь запас света и провизии для продолжительной вылазки."]
+   id: "0000000000001051"
+   icon: "minecraft:lantern"
+   rewards: [{ id: "0000000000003051" type: "xp" xp: 10 }]
+   tasks: [
+    { count: 32L id: "0000000000002051" item: "minecraft:torch" type: "item" }
+    { count: 16L id: "0000000000002052" item: "minecraft:cooked_beef" type: "item" }
+   ]
+   title: "Экспедиционный запас"
+   x: -4.0d
+   y: 2.0d
+  }
+  {
+   dependencies: ["0000000000001050"]
+   description: ["Собери компас и часы: ориентирование особенно важно вдали от базы."]
+   id: "0000000000001052"
+   icon: "minecraft:compass"
+   rewards: [{ id: "0000000000003052" type: "xp" xp: 10 }]
+   tasks: [
+    { id: "0000000000002053" item: "minecraft:compass" type: "item" }
+    { id: "0000000000002054" item: "minecraft:clock" type: "item" }
+   ]
+   title: "Навигационный комплект"
+   x: 4.0d
+   y: 2.0d
+  }
+  {
+   dependencies: ["0000000000001051"]
+   description: ["Собери железо и золото для ремонта найденного оборудования и обмена."]
+   id: "0000000000001053"
+   icon: "minecraft:iron_ingot"
+   rewards: [{ id: "0000000000003053" type: "xp" xp: 15 }]
+   tasks: [
+    { count: 16L id: "0000000000002055" item: "minecraft:iron_ingot" type: "item" }
+    { count: 8L id: "0000000000002056" item: "minecraft:gold_ingot" type: "item" }
+   ]
+   title: "Материалы для ремонта"
+   x: -4.0d
+   y: 4.0d
+  }
+  {
+   dependencies: ["0000000000001052"]
+   description: ["Найди жемчуг Края — он пригодится для дальнейшего поиска редких объектов и перемещений."]
+   id: "0000000000001054"
+   icon: "minecraft:ender_pearl"
+   rewards: [{ id: "0000000000003054" type: "xp" xp: 15 }]
+   tasks: [{ count: 4L id: "0000000000002057" item: "minecraft:ender_pearl" type: "item" }]
+   title: "Редкие трофеи"
+   x: 4.0d
+   y: 4.0d
+  }
+  {
+   dependencies: ["0000000000001053"]
+   description: ["Доберись до Нижнего мира. Не забывай о защите от огня и заранее подготовь путь отхода."]
+   id: "0000000000001055"
+   icon: "minecraft:obsidian"
+   rewards: [{ id: "0000000000003055" type: "xp" xp: 15 }]
+   tasks: [{ id: "0000000000002058" dimension: "minecraft:the_nether" type: "dimension" }]
+   title: "Выход за пределы"
+   x: 0.0d
+   y: 6.0d
+  }
+  {
+   dependencies: ["0000000000001055"]
+   description: ["Добудь стержни ифрита для создания продвинутых компонентов."]
+   id: "0000000000001056"
+   icon: "minecraft:blaze_rod"
+   rewards: [{ id: "0000000000003056" type: "xp" xp: 20 }]
+   tasks: [{ count: 4L id: "0000000000002059" item: "minecraft:blaze_rod" type: "item" }]
+   title: "Компоненты из опасной зоны"
+   x: 0.0d
+   y: 8.0d
+  }
+ ]
+ title: "Экспедиции и разведка"
+}
