@@ -4,7 +4,7 @@
 	description: ["Создавай независимые производственные ветки. Начни с базовой инфраструктуры, затем развивай электричество, переработку и автоматизацию."]
 	filename: "02_power"
 	group: ""
-	icon: "minecraft:redstone"
+	icon: "superbwarfare:battery"
 	id: "0000000000004001"
 	order_index: 1
 	quest_links: [ ]
@@ -13,7 +13,7 @@
 			dependencies: ["0000000000001000"]
 			description: ["Скрафти печь и подготовь площадку под первые машины."]
 			id: "0000000000001007"
-			icon: "minecraft:furnace"
+			icon: "superbwarfare:medium_battery_pack"
 			rewards: [{ id: "0000000000003007" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002007" item: "minecraft:furnace" only_from_crafting: true type: "item" }]
 			title: "Промышленный фундамент"
@@ -68,7 +68,7 @@
 			dependencies: ["0000000000001007"]
 			description: ["Собери 16 редстоунов и 16 железных слитков для расширения и обслуживания энергосети."]
 			id: "000000000000100C"
-			icon: "minecraft:redstone"
+			icon: "superbwarfare:large_motor"
 			rewards: [{ id: "000000000000300C" type: "xp" xp: 5 }]
 			tasks: [
 				{ count: 16L id: "000000000000200C" item: "minecraft:redstone" type: "item" }
@@ -82,7 +82,7 @@
 			dependencies: ["0000000000001008"]
 			description: ["Скрафти 4 блока железа для расширения производственной площадки и создания резервных компонентов."]
 			id: "000000000000100D"
-			icon: "minecraft:iron_block"
+			icon: "superbwarfare:steel_ingot"
 			rewards: [{ id: "000000000000300D" type: "xp" xp: 15 }]
 			tasks: [{ count: 4L id: "000000000000200D" item: "minecraft:iron_block" only_from_crafting: true type: "item" }]
 			title: "Промышленный запас"
@@ -94,7 +94,7 @@
 			dependencies: ["000000000000100C"]
 			description: ["Подготовь 32 медных слитка для кабелей, компонентов и расширения энергосети."]
 			id: "0000000000001083"
-			icon: "minecraft:copper_ingot"
+			icon: "superbwarfare:charging_station"
 			rewards: [{ id: "0000000000003083" type: "xp" xp: 10 }]
 			tasks: [{ count: 32L id: "0000000000002086" item: "minecraft:copper_ingot" type: "item" }]
 			title: "Запас проводников"
@@ -105,7 +105,7 @@
 			dependencies: ["0000000000001009"]
 			description: ["Скрафти 16 обогащённых железных слитков или подготовь эквивалентный запас железа для дальнейшей переработки."]
 			id: "0000000000001084"
-			icon: "minecraft:iron_ingot"
+			icon: "superbwarfare:battery"
 			rewards: [{ id: "0000000000003084" type: "xp" xp: 10 }]
 			tasks: [{ count: 16L id: "0000000000002087" item: "minecraft:iron_ingot" type: "item" }]
 			title: "Промышленная партия металла"
@@ -116,7 +116,7 @@
 			dependencies: ["000000000000100A"]
 			description: ["Скрафти 8 редстоун-блоков для управляющих цепей и автоматических механизмов."]
 			id: "0000000000001085"
-			icon: "minecraft:redstone_block"
+			icon: "superbwarfare:medium_battery_pack"
 			rewards: [{ id: "0000000000003085" type: "xp" xp: 15 }]
 			tasks: [{ count: 8L id: "0000000000002088" item: "minecraft:redstone_block" only_from_crafting: true type: "item" }]
 			title: "Управляющие компоненты"
