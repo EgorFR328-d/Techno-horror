@@ -36,6 +36,7 @@
       "minecraft:birch_forest": "2026-12-24 12:36:26 +0900",
       "minecraft:windswept_hills": "2026-12-24 12:35:03 +0900",
       "minecraft:beach": "2026-12-24 12:26:28 +0900",
+      "minecraft:dark_forest": "2026-12-24 12:48:57 +0900",
       "minecraft:river": "2026-12-24 12:26:23 +0900",
       "minecraft:swamp": "2026-12-24 12:35:22 +0900",
       "minecraft:cold_ocean": "2026-12-24 12:41:05 +0900",
@@ -78,6 +79,18 @@
     },
     "done": true
   },
+  "cold_sweat:recipes/thermometer": {
+    "criteria": {
+      "temperature": "2026-12-24 12:35:04 +0900"
+    },
+    "done": true
+  },
+  "cold_sweat:extreme_temps": {
+    "criteria": {
+      "requirement": "2026-12-24 12:35:04 +0900"
+    },
+    "done": true
+  },
   "minecraft:recipes/transportation/cherry_boat": {
     "criteria": {
       "in_water": "2026-12-24 12:42:07 +0900"
@@ -93,12 +106,6 @@
   "minecraft:recipes/transportation/acacia_boat": {
     "criteria": {
       "in_water": "2026-12-24 12:42:07 +0900"
-    },
-    "done": true
-  },
-  "minecraft:adventure/root": {
-    "criteria": {
-      "killed_something": "2026-12-24 12:42:08 +0900"
     },
     "done": true
   },
@@ -132,21 +139,15 @@
     },
     "done": true
   },
-  "cold_sweat:recipes/thermometer": {
-    "criteria": {
-      "temperature": "2026-12-24 12:35:04 +0900"
-    },
-    "done": true
-  },
-  "cold_sweat:extreme_temps": {
-    "criteria": {
-      "requirement": "2026-12-24 12:35:04 +0900"
-    },
-    "done": true
-  },
   "minecraft:recipes/transportation/dark_oak_boat": {
     "criteria": {
       "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-12-24 12:42:08 +0900"
     },
     "done": true
   },
