@@ -31,8 +31,19 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
+      "minecraft:deep_ocean": "2026-12-24 12:42:00 +0900",
+      "minecraft:sunflower_plains": "2026-12-24 12:41:53 +0900",
+      "minecraft:birch_forest": "2026-12-24 12:36:26 +0900",
+      "minecraft:windswept_hills": "2026-12-24 12:35:03 +0900",
       "minecraft:beach": "2026-12-24 12:26:28 +0900",
       "minecraft:river": "2026-12-24 12:26:23 +0900",
+      "minecraft:swamp": "2026-12-24 12:35:22 +0900",
+      "minecraft:cold_ocean": "2026-12-24 12:41:05 +0900",
+      "minecraft:forest": "2026-12-24 12:35:09 +0900",
+      "minecraft:ocean": "2026-12-24 12:41:52 +0900",
+      "minecraft:windswept_savanna": "2026-12-24 12:35:19 +0900",
+      "minecraft:old_growth_birch_forest": "2026-12-24 12:36:22 +0900",
+      "minecraft:meadow": "2026-12-24 12:37:59 +0900",
       "minecraft:plains": "2026-12-24 12:09:25 +0900"
     },
     "done": false
@@ -64,6 +75,78 @@
   "superbwarfare:recipes/misc/functional_perk_data_chip_from_blueprint_boost": {
     "criteria": {
       "has_perk/researchable/functional": "2026-12-24 12:27:59 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/bamboo_raft": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/acacia_boat": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-12-24 12:42:08 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/jungle_boat": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/spruce_boat": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/birch_boat": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/mangrove_boat": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
+    },
+    "done": true
+  },
+  "cold_sweat:recipes/thermometer": {
+    "criteria": {
+      "temperature": "2026-12-24 12:35:04 +0900"
+    },
+    "done": true
+  },
+  "cold_sweat:extreme_temps": {
+    "criteria": {
+      "requirement": "2026-12-24 12:35:04 +0900"
+    },
+    "done": true
+  },
+  "minecraft:recipes/transportation/dark_oak_boat": {
+    "criteria": {
+      "in_water": "2026-12-24 12:42:07 +0900"
     },
     "done": true
   },
