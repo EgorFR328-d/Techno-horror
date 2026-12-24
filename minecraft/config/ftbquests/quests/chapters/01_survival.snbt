@@ -85,6 +85,45 @@
 			x: 0.0d
 			y: 6.0d
 		}
+
+		{
+			dependencies: ["0000000000001005"]
+			description: ["Скрафти наковальню. Она позволит ремонтировать и обслуживать снаряжение перед дальними вылазками."]
+			id: "0000000000001080"
+			icon: "minecraft:anvil"
+			rewards: [{ id: "0000000000003080" type: "xp" xp: 10 }]
+			tasks: [{ id: "0000000000002080" item: "minecraft:anvil" only_from_crafting: true type: "item" }]
+			title: "Ремонтный участок"
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0000000000001003"]
+			description: ["Подготовь кровать и безопасное место для восстановления. Не оставляй убежище открытым ночью."]
+			id: "0000000000001081"
+			icon: "minecraft:red_bed"
+			rewards: [{ id: "0000000000003081" type: "xp" xp: 10 }]
+			tasks: [{ id: "0000000000002081" item: "minecraft:red_bed" type: "item" }]
+			title: "Место для отдыха"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000001006"]
+			description: ["Собери полный комплект железной брони. Это базовый уровень защиты для опасных вылазок."]
+			id: "0000000000001082"
+			icon: "minecraft:iron_chestplate"
+			rewards: [{ id: "0000000000003082" type: "xp" xp: 15 }]
+			tasks: [
+				{ id: "0000000000002082" item: "minecraft:iron_helmet" type: "item" }
+				{ id: "0000000000002083" item: "minecraft:iron_chestplate" type: "item" }
+				{ id: "0000000000002084" item: "minecraft:iron_leggings" type: "item" }
+				{ id: "0000000000002085" item: "minecraft:iron_boots" type: "item" }
+			]
+			title: "Комплект полевой защиты"
+			x: 0.0d
+			y: 8.0d
+		}
 	]
 	title: "Выживание"
 }
