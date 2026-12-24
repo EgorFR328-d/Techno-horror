@@ -234,14 +234,14 @@ key_key.mhwarfare.bradley.tow:key.mouse.right
 key_key.mhwarfare.bmp2.view:key.keyboard.f7
 key_key.mhwarfare.bmp2.free:key.keyboard.c
 key_key.mhwarfare.bmp2.vision:key.keyboard.f10
-key_key.mhwarfare.bmp2.smoke:key.keyboard.r
+key_key.mhwarfare.bmp2.smoke:key.keyboard.8
 key_key.mhwarfare.bmp2.feed:key.keyboard.comma
 key_key.mhwarfare.bmp2.rate:key.keyboard.period
 key_key.mhwarfare.bradley.roof:key.keyboard.semicolon:CONTROL
 key_key.mhwarfare.bmp2.rear_left:key.keyboard.semicolon
 key_key.mhwarfare.bmp2.rear_right:key.keyboard.apostrophe
 key_key.mhwarfare.an2t.cargo:key.keyboard.left.bracket
-key_key.mhwarfare.stinger_reload:key.keyboard.r
+key_key.mhwarfare.stinger_reload:key.keyboard.9
 key_key.mhwarfare.medical_give_up:key.keyboard.k
 key_key.mhwarfare.medical_quick_treat:key.keyboard.comma
 key_key.mhwarfare.parachute.cut:key.keyboard.c
