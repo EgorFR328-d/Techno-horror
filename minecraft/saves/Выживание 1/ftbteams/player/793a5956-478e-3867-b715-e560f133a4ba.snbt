@@ -1,0 +1,17 @@
+{
+	id: "793a5956-478e-3867-b715-e560f133a4ba"
+	type: "player"
+	player_name: "EgorFR328"
+	ranks: {
+		793a5956-478e-3867-b715-e560f133a4ba: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "EgorFR328"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FFAB59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}
