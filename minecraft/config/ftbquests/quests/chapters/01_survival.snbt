@@ -1,84 +1,158 @@
 {
-  default_hide_dependency_lines: false
-  default_quest_shape: "circle"
-  description: ["Первые дни кризиса. Обустрой укрытие, обеспечь себя едой и подготовь снаряжение. Ветки можно проходить параллельно."]
-  filename: "01_survival"
-  group: ""
-  icon: "minecraft:campfire"
-  id: "0000000000004000"
-  order_index: 0
-  quest_links: [ ]
-  quests: [
-    {
-      
-      description: ["Скрафти верстак — он станет отправной точкой для самостоятельного выживания."]
-      id: "0000000000001000"
-      rewards: [{ id: "0000000000003000" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002000" item: "minecraft:crafting_table" type: "item"  only_from_crafting: true }]
-      title: "Полевой верстак"
-      x: 0.0d
-      y: 0.0d
-    }
-    {
-      dependencies: ["0000000000001000"]
-      description: ["Скрафти или собери 16 досок для укрепления убежища."]
-      id: "0000000000001001"
-      rewards: [{ id: "0000000000003001" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002001" item: "minecraft:oak_planks" type: "item" count: 16L only_from_crafting: true }]
-      title: "Материалы для укрытия"
-      x: -3.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["0000000000001000"]
-      description: ["Скрафти каменную кирку, чтобы добывать более прочные материалы."]
-      id: "0000000000001002"
-      rewards: [{ id: "0000000000003002" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002002" item: "minecraft:stone_pickaxe" type: "item"  only_from_crafting: true }]
-      title: "Каменные инструменты"
-      x: 0.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["0000000000001000"]
-      description: ["Скрафти костёр. Он поможет пережить холод и станет полезным источником света."]
-      id: "0000000000001003"
-      rewards: [{ id: "0000000000003003" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002003" item: "minecraft:campfire" type: "item"  only_from_crafting: true }]
-      title: "Тепло и свет"
-      x: 3.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["0000000000001000"]
-      description: ["Приготовь или найди 8 единиц еды. Вылазки без запаса провизии слишком рискованны."]
-      id: "0000000000001004"
-      rewards: [{ id: "0000000000003004" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002004" item: "minecraft:cooked_beef" type: "item" count: 8L  }]
-      title: "Запас провизии"
-      x: 6.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["0000000000001002"]
-      description: ["Найди или выплавь 8 железных слитков для дальнейшего снаряжения."]
-      id: "0000000000001005"
-      rewards: [{ id: "0000000000003005" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002005" item: "minecraft:iron_ingot" type: "item" count: 8L  }]
-      title: "Металлические заготовки"
-      x: 0.0d
-      y: 4.0d
-    }
-    {
-      dependencies: ["0000000000001002"]
-      description: ["Скрафти щит. Он пригодится против ближних атак и при отступлении."]
-      id: "0000000000001006"
-      rewards: [{ id: "0000000000003006" type: "xp" xp: 15 }]
-      tasks: [{ id: "0000000000002006" item: "minecraft:shield" type: "item"  only_from_crafting: true }]
-      title: "Щит для экспедиций"
-      x: 0.0d
-      y: 6.0d
-    }
-  ]
-  title: "Выживание"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "01_survival"
+	group: ""
+	icon: "minecraft:campfire"
+	id: "0000000000004000"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Скрафти верстак — он станет отправной точкой для самостоятельного выживания."]
+			id: "0000000000001000"
+			rewards: [{
+				id: "0000000000003000"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "0000000000002000"
+				item: "minecraft:crafting_table"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Полевой верстак"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000001000"]
+			description: ["Скрафти или собери 16 досок для укрепления убежища."]
+			id: "0000000000001001"
+			rewards: [{
+				id: "0000000000003001"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 16L
+				id: "0000000000002001"
+				item: "minecraft:oak_planks"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Материалы для укрытия"
+			x: -3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001000"]
+			description: ["Скрафти каменную кирку, чтобы добывать более прочные материалы."]
+			id: "0000000000001002"
+			rewards: [{
+				id: "0000000000003002"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "0000000000002002"
+				item: {
+					Count: 1
+					id: "minecraft:stone_pickaxe"
+					tag: {
+						Damage: 0
+					}
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Каменные инструменты"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001000"]
+			description: ["Скрафти костёр. Он поможет пережить холод и станет полезным источником света."]
+			id: "0000000000001003"
+			rewards: [{
+				id: "0000000000003003"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "0000000000002003"
+				item: "minecraft:campfire"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Тепло и свет"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001000"]
+			description: ["Приготовь или найди 8 единиц еды. Вылазки без запаса провизии слишком рискованны."]
+			id: "0000000000001004"
+			rewards: [{
+				id: "0000000000003004"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 8L
+				id: "0000000000002004"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			title: "Запас провизии"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001002"]
+			description: ["Найди или выплавь 8 железных слитков для дальнейшего снаряжения."]
+			id: "0000000000001005"
+			rewards: [{
+				id: "0000000000003005"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 8L
+				id: "0000000000002005"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			title: "Металлические заготовки"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000001002"]
+			description: ["Скрафти щит. Он пригодится против ближних атак и при отступлении."]
+			id: "0000000000001006"
+			rewards: [{
+				id: "0000000000003006"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0000000000002006"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Щит для экспедиций"
+			x: 0.0d
+			y: 6.0d
+		}
+	]
+	title: "Выживание"
 }

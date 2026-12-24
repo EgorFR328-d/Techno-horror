@@ -1,164 +1,302 @@
 {
-  default_hide_dependency_lines: false
-  default_quest_shape: "circle"
-  description: ["Строй охранные системы, контролируй доступ и автоматизируй базу. Камеры, компьютеры и механическая защита — независимые ветки."]
-  filename: "05_security"
-  group: ""
-  icon: "minecraft:observer"
-  id: "0000000000004004"
-  order_index: 4
-  quest_links: [ ]
-  quests: [
-    {
-      dependencies: ["0000000000001000"]
-      description: ["Скрафти 2 железные двери для защиты основных входов."]
-      id: "000000000000101C"
-      rewards: [{ id: "000000000000301C" type: "xp" xp: 5 }]
-      tasks: [{ id: "000000000000201C" item: "minecraft:iron_door" type: "item" count: 2L only_from_crafting: true }]
-      title: "Укреплённый вход"
-      x: 0.0d
-      y: 0.0d
-    }
-    {
-      dependencies: ["000000000000101C"]
-      description: ["Скрафти 2 наблюдателя и используй их для обнаружения изменений в периметре."]
-      id: "000000000000101D"
-      rewards: [{ id: "000000000000301D" type: "xp" xp: 5 }]
-      tasks: [{ id: "000000000000201D" item: "minecraft:observer" type: "item" count: 2L only_from_crafting: true }]
-      title: "Сигнализация"
-      x: -4.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["000000000000101C"]
-      description: ["Скрафти 2 рычага для организации контролируемого доступа."]
-      id: "000000000000101E"
-      rewards: [{ id: "000000000000301E" type: "xp" xp: 5 }]
-      tasks: [{ id: "000000000000201E" item: "minecraft:lever" type: "item" count: 2L only_from_crafting: true }]
-      title: "Система доступа"
-      x: 0.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["000000000000101C"]
-      description: ["Скрафти камеру SecurityCraft для контроля подходов к базе."]
-      id: "000000000000101F"
-      rewards: [{ id: "000000000000301F" type: "xp" xp: 5 }]
-      tasks: [{ id: "000000000000201F" item: "securitycraft:security_camera" type: "item"  only_from_crafting: true }]
-      title: "Камера наблюдения"
-      x: 4.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["000000000000101F"]
-      description: ["Скрафти компьютер CC: Tweaked и используй его как управляющий узел."]
-      id: "0000000000001020"
-      rewards: [{ id: "0000000000003020" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002020" item: "computercraft:computer_normal" type: "item"  only_from_crafting: true }]
-      title: "Компьютер охраны"
-      x: 4.0d
-      y: 4.0d
-    }
-    {
-      dependencies: ["000000000000101F"]
-      description: ["Скрафти воздушный компрессор PneumaticCraft для питания автоматических механизмов."]
-      id: "0000000000001021"
-      rewards: [{ id: "0000000000003021" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002021" item: "pneumaticcraft:air_compressor" type: "item"  only_from_crafting: true }]
-      title: "Пневматический привод"
-      x: 8.0d
-      y: 4.0d
-    }
-    {
-      dependencies: ["000000000000101C"]
-      description: ["Скрафти 4 сундука для раздельного хранения боеприпасов, еды и технических материалов."]
-      id: "0000000000001022"
-      rewards: [{ id: "0000000000003022" type: "xp" xp: 15 }]
-      tasks: [{ id: "0000000000002022" item: "minecraft:chest" type: "item" count: 4L only_from_crafting: true }]
-      title: "Резервные хранилища"
-      x: -4.0d
-      y: 4.0d
-    }
-    {
-      dependencies: ["000000000000101F"]
-      description: ["Скрафти монитор камер SecurityCraft, чтобы просматривать изображение с установленных камер."]
-      id: "0000000000001030"
-      rewards: [{ id: "0000000000003030" type: "xp" xp: 10 }]
-      tasks: [{ id: "0000000000002030" item: "securitycraft:camera_monitor" type: "item" only_from_crafting: true }]
-      title: "Пульт видеонаблюдения"
-      x: 4.0d
-      y: 6.0d
-    }
-    {
-      dependencies: ["000000000000101C"]
-      description: ["Скрафти кодовую панель и настрой защищённый вход с паролем."]
-      id: "0000000000001031"
-      rewards: [{ id: "0000000000003031" type: "xp" xp: 10 }]
-      tasks: [{ id: "0000000000002031" item: "securitycraft:keypad" type: "item" only_from_crafting: true }]
-      title: "Кодовый доступ"
-      x: 0.0d
-      y: 4.0d
-    }
-    {
-      dependencies: ["0000000000001031"]
-      description: ["Скрафти ретинальный сканер для организации доступа по биометрической проверке."]
-      id: "0000000000001032"
-      rewards: [{ id: "0000000000003032" type: "xp" xp: 15 }]
-      tasks: [{ id: "0000000000002032" item: "securitycraft:retinal_scanner" type: "item" only_from_crafting: true }]
-      title: "Биометрическая защита"
-      x: 0.0d
-      y: 6.0d
-    }
-    {
-      dependencies: ["000000000000101D"]
-      description: ["Скрафти сканер инвентаря для проверки предметов при прохождении через защищённый коридор."]
-      id: "0000000000001033"
-      rewards: [{ id: "0000000000003033" type: "xp" xp: 10 }]
-      tasks: [{ id: "0000000000002033" item: "securitycraft:inventory_scanner" type: "item" only_from_crafting: true }]
-      title: "Контроль содержимого"
-      x: -4.0d
-      y: 4.0d
-    }
-    {
-      dependencies: ["000000000000101D"]
-      description: ["Скрафти лазерный блок и создай защищённый периметр с обнаружением нарушителей."]
-      id: "0000000000001034"
-      rewards: [{ id: "0000000000003034" type: "xp" xp: 10 }]
-      tasks: [{ id: "0000000000002034" item: "securitycraft:laser_block" type: "item" only_from_crafting: true }]
-      title: "Лазерный периметр"
-      x: -8.0d
-      y: 4.0d
-    }
-    {
-      dependencies: ["0000000000001034"]
-      description: ["Скрафти сирену тревоги для оповещения о проникновении на территорию."]
-      id: "0000000000001035"
-      rewards: [{ id: "0000000000003035" type: "xp" xp: 10 }]
-      tasks: [{ id: "0000000000002035" item: "securitycraft:alarm" type: "item" only_from_crafting: true }]
-      title: "Система оповещения"
-      x: -8.0d
-      y: 6.0d
-    }
-    {
-      dependencies: ["000000000000101F"]
-      description: ["Скрафти переносной радар для обнаружения игроков поблизости во время вылазок."]
-      id: "0000000000001036"
-      rewards: [{ id: "0000000000003036" type: "xp" xp: 10 }]
-      tasks: [{ id: "0000000000002036" item: "securitycraft:portable_radar" type: "item" only_from_crafting: true }]
-      title: "Переносной радар"
-      x: 8.0d
-      y: 6.0d
-    }
-    {
-      dependencies: ["0000000000001034"]
-      description: ["Скрафти автоматическую турель SecurityCraft для защиты периметра."]
-      id: "0000000000001037"
-      rewards: [{ id: "0000000000003037" type: "xp" xp: 15 }]
-      tasks: [{ id: "0000000000002037" item: "securitycraft:sentry" type: "item" only_from_crafting: true }]
-      title: "Автоматическая турель"
-      x: -4.0d
-      y: 6.0d
-    }
-  ]
-  title: "Безопасность и автоматизация"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "05_security"
+	group: ""
+	icon: "minecraft:observer"
+	id: "0000000000004004"
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0000000000001000"]
+			description: ["Скрафти 2 железные двери для защиты основных входов."]
+			id: "000000000000101C"
+			rewards: [{
+				id: "000000000000301C"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 2L
+				id: "000000000000201C"
+				item: "minecraft:iron_door"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Укреплённый вход"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["000000000000101C"]
+			description: ["Скрафти 2 наблюдателя и используй их для обнаружения изменений в периметре."]
+			id: "000000000000101D"
+			rewards: [{
+				id: "000000000000301D"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 2L
+				id: "000000000000201D"
+				item: "minecraft:observer"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Сигнализация"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000000101C"]
+			description: ["Скрафти 2 рычага для организации контролируемого доступа."]
+			id: "000000000000101E"
+			rewards: [{
+				id: "000000000000301E"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 2L
+				id: "000000000000201E"
+				item: "minecraft:lever"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Система доступа"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000000101C"]
+			description: ["Скрафти камеру SecurityCraft для контроля подходов к базе."]
+			id: "000000000000101F"
+			rewards: [{
+				id: "000000000000301F"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "000000000000201F"
+				item: "securitycraft:security_camera"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Камера наблюдения"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["000000000000101F"]
+			description: ["Скрафти компьютер CC: Tweaked и используй его как управляющий узел."]
+			id: "0000000000001020"
+			rewards: [{
+				id: "0000000000003020"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "0000000000002020"
+				item: "computercraft:computer_normal"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Компьютер охраны"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000000101F"]
+			description: ["Скрафти воздушный компрессор PneumaticCraft для питания автоматических механизмов."]
+			id: "0000000000001021"
+			rewards: [{
+				id: "0000000000003021"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "0000000000002021"
+				item: "pneumaticcraft:air_compressor"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Пневматический привод"
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000000101C"]
+			description: ["Скрафти 4 сундука для раздельного хранения боеприпасов, еды и технических материалов."]
+			id: "0000000000001022"
+			rewards: [{
+				id: "0000000000003022"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				count: 4L
+				id: "0000000000002022"
+				item: "minecraft:chest"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Резервные хранилища"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000000101F"]
+			description: ["Скрафти монитор камер SecurityCraft, чтобы просматривать изображение с установленных камер."]
+			id: "0000000000001030"
+			rewards: [{
+				id: "0000000000003030"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0000000000002030"
+				item: "securitycraft:camera_monitor"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Пульт видеонаблюдения"
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000000101C"]
+			description: ["Скрафти кодовую панель и настрой защищённый вход с паролем."]
+			id: "0000000000001031"
+			rewards: [{
+				id: "0000000000003031"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0000000000002031"
+				item: "securitycraft:keypad"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Кодовый доступ"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000001031"]
+			description: ["Скрафти ретинальный сканер для организации доступа по биометрической проверке."]
+			id: "0000000000001032"
+			rewards: [{
+				id: "0000000000003032"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0000000000002032"
+				item: "securitycraft:retinal_scanner"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Биометрическая защита"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000000101D"]
+			description: ["Скрафти сканер инвентаря для проверки предметов при прохождении через защищённый коридор."]
+			id: "0000000000001033"
+			rewards: [{
+				id: "0000000000003033"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0000000000002033"
+				item: "securitycraft:inventory_scanner"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Контроль содержимого"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000000101D"]
+			description: ["Скрафти лазерный блок и создай защищённый периметр с обнаружением нарушителей."]
+			id: "0000000000001034"
+			rewards: [{
+				id: "0000000000003034"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0000000000002034"
+				item: "securitycraft:laser_block"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Лазерный периметр"
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000001034"]
+			description: ["Скрафти сирену тревоги для оповещения о проникновении на территорию."]
+			id: "0000000000001035"
+			rewards: [{
+				id: "0000000000003035"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0000000000002035"
+				item: "securitycraft:alarm"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Система оповещения"
+			x: -8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000000101F"]
+			description: ["Скрафти переносной радар для обнаружения игроков поблизости во время вылазок."]
+			id: "0000000000001036"
+			rewards: [{
+				id: "0000000000003036"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				id: "0000000000002036"
+				item: "securitycraft:portable_radar"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Переносной радар"
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000001034"]
+			description: ["Скрафти автоматическую турель SecurityCraft для защиты периметра."]
+			id: "0000000000001037"
+			rewards: [{
+				id: "0000000000003037"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "0000000000002037"
+				item: "securitycraft:sentry"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Автоматическая турель"
+			x: -4.0d
+			y: 6.0d
+		}
+	]
+	title: "Безопасность и автоматизация"
 }

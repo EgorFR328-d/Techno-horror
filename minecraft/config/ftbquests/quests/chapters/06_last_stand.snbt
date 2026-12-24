@@ -1,74 +1,128 @@
 {
-  default_hide_dependency_lines: false
-  default_quest_shape: "circle"
-  description: ["Подготовь автономную базу и запас ресурсов на случай длительного кризиса. Это набор сложных независимых целей, а не обязательная линейная концовка."]
-  filename: "06_last_stand"
-  group: ""
-  icon: "minecraft:nether_star"
-  id: "0000000000004005"
-  order_index: 5
-  quest_links: [ ]
-  quests: [
-    {
-      dependencies: ["0000000000001000"]
-      description: ["Найди 8 алмазов для создания высокотехнологичного оборудования и прочного снаряжения."]
-      id: "0000000000001023"
-      rewards: [{ id: "0000000000003023" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002023" item: "minecraft:diamond" type: "item" count: 8L  }]
-      title: "Алмазный резерв"
-      x: 0.0d
-      y: 0.0d
-    }
-    {
-      dependencies: ["0000000000001023"]
-      description: ["Скрафти эндер-сундук для доступа к важным запасам из удалённых точек."]
-      id: "0000000000001024"
-      rewards: [{ id: "0000000000003024" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002024" item: "minecraft:ender_chest" type: "item"  only_from_crafting: true }]
-      title: "Эндер-хранилище"
-      x: -4.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["0000000000001023"]
-      description: ["Скрафти маяк для обозначения и защиты ключевой территории."]
-      id: "0000000000001025"
-      rewards: [{ id: "0000000000003025" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002025" item: "minecraft:beacon" type: "item"  only_from_crafting: true }]
-      title: "Источник энергии маяка"
-      x: 0.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["0000000000001023"]
-      description: ["Собери 4 блока обсидиана для подготовки защищённого энергетического узла."]
-      id: "0000000000001026"
-      rewards: [{ id: "0000000000003026" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002026" item: "minecraft:obsidian" type: "item" count: 4L  }]
-      title: "Реакторная инфраструктура"
-      x: 4.0d
-      y: 2.0d
-    }
-    {
-      dependencies: ["0000000000001024"]
-      description: ["Найди или создай 2 незеритовых слитка для высокоуровневого снаряжения."]
-      id: "0000000000001027"
-      rewards: [{ id: "0000000000003027" type: "xp" xp: 5 }]
-      tasks: [{ id: "0000000000002027" item: "minecraft:netherite_ingot" type: "item" count: 2L  }]
-      title: "Запас прочности"
-      x: -4.0d
-      y: 4.0d
-    }
-    {
-      dependencies: ["0000000000001024"]
-      description: ["Скрафти шалкеровые ящики для транспортировки боеприпасов и ресурсов."]
-      id: "0000000000001028"
-      rewards: [{ id: "0000000000003028" type: "xp" xp: 15 }]
-      tasks: [{ id: "0000000000002028" item: "minecraft:shulker_box" type: "item" count: 2L only_from_crafting: true }]
-      title: "Мобильный резерв"
-      x: 0.0d
-      y: 4.0d
-    }
-  ]
-  title: "Последний рубеж"
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "06_last_stand"
+	group: ""
+	icon: "minecraft:nether_star"
+	id: "0000000000004005"
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0000000000001000"]
+			description: ["Найди 8 алмазов для создания высокотехнологичного оборудования и прочного снаряжения."]
+			id: "0000000000001023"
+			rewards: [{
+				id: "0000000000003023"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 8L
+				id: "0000000000002023"
+				item: "minecraft:diamond"
+				type: "item"
+			}]
+			title: "Алмазный резерв"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000001023"]
+			description: ["Скрафти эндер-сундук для доступа к важным запасам из удалённых точек."]
+			id: "0000000000001024"
+			rewards: [{
+				id: "0000000000003024"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "0000000000002024"
+				item: "minecraft:ender_chest"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Эндер-хранилище"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001023"]
+			description: ["Скрафти маяк для обозначения и защиты ключевой территории."]
+			id: "0000000000001025"
+			rewards: [{
+				id: "0000000000003025"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				id: "0000000000002025"
+				item: "minecraft:beacon"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Источник энергии маяка"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001023"]
+			description: ["Собери 4 блока обсидиана для подготовки защищённого энергетического узла."]
+			id: "0000000000001026"
+			rewards: [{
+				id: "0000000000003026"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 4L
+				id: "0000000000002026"
+				item: "minecraft:obsidian"
+				type: "item"
+			}]
+			title: "Реакторная инфраструктура"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001024"]
+			description: ["Найди или создай 2 незеритовых слитка для высокоуровневого снаряжения."]
+			id: "0000000000001027"
+			rewards: [{
+				id: "0000000000003027"
+				type: "xp"
+				xp: 5
+			}]
+			tasks: [{
+				count: 2L
+				id: "0000000000002027"
+				item: "minecraft:netherite_ingot"
+				type: "item"
+			}]
+			title: "Запас прочности"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000001024"]
+			description: ["Скрафти шалкеровые ящики для транспортировки боеприпасов и ресурсов."]
+			id: "0000000000001028"
+			rewards: [{
+				id: "0000000000003028"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				count: 2L
+				id: "0000000000002028"
+				item: "minecraft:shulker_box"
+				only_from_crafting: true
+				type: "item"
+			}]
+			title: "Мобильный резерв"
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+	title: "Последний рубеж"
 }
