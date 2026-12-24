@@ -55,11 +55,11 @@
 		}
 		{
 			dependencies: ["0000000000001029"]
-			description: ["Найди любое базовое оружие TaCZ в сундуках, военных структурах или других источниках добычи."]
+			description: ["Найди любое базовое оружие TaCZ в сундуках, военных структурах или других источниках добычи, затем отметь выполнение вручную."]
 			id: "000000000000102D"
 			icon: "minecraft:crossbow"
 			rewards: [{ id: "000000000000302D" type: "xp" xp: 5 }]
-			tasks: [{ id: "000000000000202D" item: "tacz:modern_kinetic_gun" type: "item" }]
+			tasks: [{ id: "000000000000202D" type: "checkmark" }]
 			title: "Найденный огнестрел"
 			x: 8.0d
 			y: 2.0d
@@ -85,6 +85,43 @@
 			title: "Подготовка к штурму"
 			x: 0.0d
 			y: 4.0d
+		}
+
+		{
+			dependencies: ["000000000000102C"]
+			description: ["Собери 64 стрелы и подготовь отдельный резерв для бесшумного оружия."]
+			id: "0000000000001092"
+			icon: "minecraft:arrow"
+			rewards: [{ id: "0000000000003092" type: "xp" xp: 10 }]
+			tasks: [{ count: 64L id: "0000000000002098" item: "minecraft:arrow" type: "item" }]
+			title: "Резерв стрел"
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000000102F"]
+			description: ["Подготовь запас прочности для ближнего боя: собери 16 железных слитков и 8 кожаных предметов."]
+			id: "0000000000001093"
+			icon: "minecraft:iron_ingot"
+			rewards: [{ id: "0000000000003093" type: "xp" xp: 15 }]
+			tasks: [
+				{ count: 16L id: "0000000000002099" item: "minecraft:iron_ingot" type: "item" }
+				{ count: 8L id: "000000000000209A" item: "minecraft:leather" type: "item" }
+			]
+			title: "Материалы для обслуживания"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["000000000000102D"]
+			description: ["Найди любое базовое оружие TaCZ в добыче, затем вручную отметь задание. Универсальный предмет TaCZ может не иметь постоянной текстуры в предпросмотре FTB Quests."]
+			id: "0000000000001094"
+			icon: "minecraft:crossbow"
+			rewards: [{ id: "0000000000003094" type: "xp" xp: 10 }]
+			tasks: [{ id: "000000000000209B" type: "checkmark" }]
+			title: "Подтверждение находки TaCZ"
+			x: 8.0d
+			y: 6.0d
 		}
 	]
 	title: "Оружие и арсенал"
