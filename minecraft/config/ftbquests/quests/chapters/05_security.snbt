@@ -4,7 +4,7 @@
 	description: ["Строй охранные системы, контролируй доступ и автоматизируй базу. Камеры, компьютеры и механическая защита — независимые ветки."]
 	filename: "05_security"
 	group: ""
-	icon: "superbwarfare:blueprint_research_table"
+	icon: "minecraft:iron_door"
 	id: "0000000000004004"
 	order_index: 4
 	quest_links: [ ]
