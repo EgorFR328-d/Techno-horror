@@ -122,7 +122,7 @@ key_key.immersiveengineering.magnetEquip:key.keyboard.s
 key_key.immersiveengineering.railgunZoom:key.mouse.middle
 key_key.immersiveengineering.chemthrowerSwitch:key.keyboard.unknown
 key_key.mhwarfare.equipment:key.keyboard.n:CONTROL
-key_key.mhwarfare.backpack:key.keyboard.x:ALT
+key_key.mhwarfare.backpack:key.keyboard.f9:CONTROL
 key_key.mhwarfare.chest_rig:key.keyboard.f9
 key_key.mhwarfare.grenade_wheel:key.keyboard.h:CONTROL
 key_key.mhwarfare.crawl:key.keyboard.c:ALT
@@ -130,7 +130,7 @@ key_key.mhwarfare.weapon_reload:key.keyboard.r:SHIFT
 key_key.mhwarfare.weapon_unload:key.keyboard.i:ALT
 key_key.mhwarfare.weapon_safety:key.keyboard.y:ALT
 key_key.mhwarfare.weapon_inspect:key.keyboard.f11:CONTROL
-key_key.mhwarfare.weapon_modifications:key.keyboard.z:ALT
+key_key.mhwarfare.weapon_modifications:key.keyboard.f9:ALT
 key_key.mhwarfare.local_push_to_talk:key.keyboard.v:CONTROL
 key_key.mhwarfare.cycle_proximity_mode:key.keyboard.g:CONTROL
 key_key.mhwarfare.radio_push_to_talk:key.keyboard.p:CONTROL
@@ -140,7 +140,7 @@ key_key.mhwarfare.open_hud_scale_settings:key.keyboard.unknown
 key_key.mhwarfare.open_radio_equipment:key.keyboard.j:CONTROL
 key_key.mhwarfare.previous_radio_channel:key.keyboard.left.bracket:CONTROL
 key_key.mhwarfare.next_radio_channel:key.keyboard.right.bracket:CONTROL
-key_key.mhwarfare.toggle_radio_power:key.keyboard.u
+key_key.mhwarfare.toggle_radio_power:key.keyboard.u:CONTROL
 key_key.mhwarfare.aircraft.launch_rockets:key.keyboard.caps.lock
 key_key.mhwarfare.tanker.forward:key.keyboard.w
 key_key.mhwarfare.tanker.reverse:key.keyboard.s
