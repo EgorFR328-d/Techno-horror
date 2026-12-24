@@ -24,7 +24,10 @@
       description: ["Собери 16 факелов и 8 приготовленных единиц еды для продолжительной вылазки."]
       id: "000000000000100F"
       rewards: [{ id: "000000000000300F" type: "xp" xp: 5 }]
-      tasks: [{ id: "000000000000200F" item: "minecraft:torch" type: "item" count: 16L  }]
+      tasks: [
+        { id: "000000000000200F" item: "minecraft:torch" type: "item" count: 16L }
+        { id: "0000000000002101" item: "minecraft:cooked_beef" type: "item" count: 8L }
+      ]
       title: "Разведывательный запас"
       x: -4.0d
       y: 2.0d
