@@ -4,7 +4,7 @@
 	description: ["Изучай заражённых через реальные столкновения и добычу. Развивай несколько направлений: защита, припасы и исследование опасных зон."]
 	filename: "04_biohazard"
 	group: ""
-	icon: "superbwarfare:medical_kit"
+	icon: "minecraft:rotten_flesh"
 	id: "0000000000004003"
 	order_index: 3
 	quest_links: [ ]
