@@ -13,6 +13,7 @@
       dependencies: ["0000000000001000"]
       description: ["Скрафти компас и подготовься отмечать найденные объекты на карте."]
       id: "000000000000100E"
+      icon: "minecraft:compass"
       rewards: [{ id: "000000000000300E" type: "xp" xp: 5 }]
       tasks: [{ id: "000000000000200E" item: "minecraft:compass" type: "item"  only_from_crafting: true }]
       title: "Подготовка к разведке"
@@ -23,6 +24,7 @@
       dependencies: ["000000000000100E"]
       description: ["Собери 16 факелов и 8 приготовленных единиц еды для продолжительной вылазки."]
       id: "000000000000100F"
+      icon: "minecraft:torch"
       rewards: [{ id: "000000000000300F" type: "xp" xp: 5 }]
       tasks: [
         { id: "000000000000200F" item: "minecraft:torch" type: "item" count: 16L }
@@ -36,6 +38,7 @@
       dependencies: ["000000000000100E"]
       description: ["Скрафти железную кирку для вскрытия и разбора препятствий."]
       id: "0000000000001010"
+      icon: "minecraft:iron_pickaxe"
       rewards: [{ id: "0000000000003010" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002010" item: "minecraft:iron_pickaxe" type: "item"  only_from_crafting: true }]
       title: "Инструменты штурмовой группы"
@@ -46,6 +49,7 @@
       dependencies: ["000000000000100E"]
       description: ["Скрафти железный меч и подготовься к столкновениям на территории объекта."]
       id: "0000000000001011"
+      icon: "minecraft:iron_sword"
       rewards: [{ id: "0000000000003011" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002011" item: "minecraft:iron_sword" type: "item"  only_from_crafting: true }]
       title: "Боевой комплект"
@@ -56,6 +60,7 @@
       dependencies: ["000000000000100E"]
       description: ["Найди огнестрельное оружие TaCZ в военном хранилище или другом источнике добычи."]
       id: "0000000000001012"
+      icon: "tacz:modern_kinetic_gun"
       rewards: [{ id: "0000000000003012" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002012" item: "tacz:modern_kinetic_gun" type: "item"   }]
       title: "Найденное вооружение"
@@ -66,6 +71,7 @@
       dependencies: ["0000000000001012"]
       description: ["Найди или подготовь 32 единицы боеприпасов TaCZ."]
       id: "0000000000001013"
+      icon: "tacz:ammo"
       rewards: [{ id: "0000000000003013" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002013" item: "tacz:ammo" type: "item" count: 32L  }]
       title: "Боеприпасы к оружию"
@@ -76,6 +82,7 @@
       dependencies: ["0000000000001010"]
       description: ["Вернись с военной вылазки с 8 железными слитками для ремонта и обустройства опорного пункта."]
       id: "0000000000001014"
+      icon: "minecraft:iron_ingot"
       rewards: [{ id: "0000000000003014" type: "xp" xp: 15 }]
       tasks: [{ id: "0000000000002014" item: "minecraft:iron_ingot" type: "item" count: 8L  }]
       title: "Трофейный запас"
