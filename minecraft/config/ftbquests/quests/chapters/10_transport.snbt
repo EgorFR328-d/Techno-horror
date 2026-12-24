@@ -1,0 +1,124 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	description: ["Освой сборку, развёртывание и обслуживание транспорта Superb Warfare. Собирай машины на Vehicle Assembling Table, заряжай их на Charging Station и храни в контейнерах."]
+	filename: "10_transport"
+	group: ""
+	icon: "superbwarfare:vehicle_assembling_table"
+	id: "0000000000004009"
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["Создай Vehicle Assembling Table — основной верстак Superb Warfare для сборки транспорта. Для установки ему потребуется свободное пространство 2×2×2 блока."]
+			id: "0000000000001095"
+			icon: "superbwarfare:vehicle_assembling_table"
+			rewards: [{ id: "0000000000003095" type: "xp" xp: 20 }]
+			tasks: [{ id: "00000000000020A6" item: "superbwarfare:vehicle_assembling_table" only_from_crafting: true type: "item" }]
+			title: "Сборочный цех"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000001095"]
+			description: ["Скрафти Crowbar. Он нужен, чтобы раскрывать контейнеры с собранной техникой и упаковывать пустые машины обратно. При распаковке заранее освободи достаточно места."]
+			id: "0000000000001096"
+			icon: "superbwarfare:crowbar"
+			rewards: [{ id: "0000000000003096" type: "xp" xp: 10 }]
+			tasks: [{ id: "00000000000020A7" item: "superbwarfare:crowbar" only_from_crafting: true type: "item" }]
+			title: "Инструмент механика"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001095"]
+			description: ["Подготовь детали для первого служебного пикапа Sodayo TenEven9: 2 стальных блока, сундук, средний аккумулятор, 4 колеса и крупный двигатель. Все компоненты загружаются в Vehicle Assembling Table."]
+			id: "0000000000001097"
+			icon: "superbwarfare:large_motor"
+			rewards: [{ id: "0000000000003097" type: "xp" xp: 20 }]
+			tasks: [
+				{ count: 2L id: "00000000000020A8" item: "superbwarfare:steel_block" type: "item" }
+				{ id: "00000000000020A9" item: "minecraft:chest" type: "item" }
+				{ id: "00000000000020AA" item: "superbwarfare:medium_battery_pack" type: "item" }
+				{ count: 4L id: "00000000000020AB" item: "superbwarfare:wheel" type: "item" }
+				{ id: "00000000000020AC" item: "superbwarfare:large_motor" type: "item" }
+			]
+			title: "Комплект для пикапа"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001097", "0000000000001096"]
+			description: ["Собери Sodayo TenEven9 Pickup через меню Vehicle Assembling Table. Полученный контейнер вынеси на ровную открытую площадку и раскрой Crowbar. После появления машины отметь задание."]
+			id: "0000000000001098"
+			icon: "superbwarfare:container"
+			rewards: [{ id: "0000000000003098" type: "xp" xp: 30 }]
+			tasks: [{ id: "00000000000020AD" type: "checkmark" }]
+			title: "Первый транспорт"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0000000000001095"]
+			description: ["Создай Charging Station Superb Warfare. Она заряжает находящиеся рядом машины и аккумуляторы: в её интерфейс можно помещать топливо или пищу, а также подавать FE от совместимых энергетических систем."]
+			id: "0000000000001099"
+			icon: "superbwarfare:charging_station"
+			rewards: [{ id: "0000000000003099" type: "xp" xp: 20 }]
+			tasks: [{ id: "00000000000020AE" item: "superbwarfare:charging_station" only_from_crafting: true type: "item" }]
+			title: "Зарядная станция"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001098", "0000000000001099"]
+			description: ["Размести Charging Station на базе, поставь пикап в радиус её действия и подай питание. Дождись зарядки машины, затем отметь задание вручную."]
+			id: "000000000000109A"
+			icon: "superbwarfare:charging_station"
+			rewards: [{ id: "000000000000309A" type: "xp" xp: 25 }]
+			tasks: [{ id: "00000000000020AF" type: "checkmark" }]
+			title: "Первый запуск"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000001098"]
+			description: ["Научись возвращать машину в контейнер: освободи площадку вокруг транспорта, возьми Crowbar, присядь и нажми ПКМ по пустой машине. Храни контейнер в защищённом складе."]
+			id: "000000000000109B"
+			icon: "superbwarfare:crowbar"
+			rewards: [{ id: "000000000000309B" type: "xp" xp: 15 }]
+			tasks: [{ id: "00000000000020B0" type: "checkmark" }]
+			title: "Упаковка и хранение"
+			x: -4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["0000000000001098", "0000000000001099"]
+			description: ["Подготовь более защищённую машину LAV-150 Commando: 6 стальных блоков, лёгкий модуль вооружения, средний аккумулятор, 4 колеса и крупный двигатель. Собери её на столе и разверни на твёрдой открытой площадке."]
+			id: "000000000000109C"
+			icon: "superbwarfare:light_armament_module"
+			rewards: [{ id: "000000000000309C" type: "xp" xp: 35 }]
+			tasks: [
+				{ count: 6L id: "00000000000020B1" item: "superbwarfare:steel_block" type: "item" }
+				{ id: "00000000000020B2" item: "superbwarfare:light_armament_module" type: "item" }
+				{ id: "00000000000020B3" item: "superbwarfare:medium_battery_pack" type: "item" }
+				{ count: 4L id: "00000000000020B4" item: "superbwarfare:wheel" type: "item" }
+				{ id: "00000000000020B5" item: "superbwarfare:large_motor" type: "item" }
+			]
+			title: "Сборка LAV-150 Commando"
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["000000000000109C"]
+			description: ["Проведи контрольный выезд на LAV-150: проверь движение, торможение, переключение мест экипажа и работу вооружения. Верни машину на базу и отметь испытание."]
+			id: "000000000000109D"
+			icon: "superbwarfare:container"
+			rewards: [{ id: "000000000000309D" type: "xp" xp: 25 }]
+			tasks: [{ id: "00000000000020B6" type: "checkmark" }]
+			title: "Полевые испытания"
+			x: 4.0d
+			y: 6.0d
+		}
+	]
+	title: "Транспорт и обслуживание"
+}
