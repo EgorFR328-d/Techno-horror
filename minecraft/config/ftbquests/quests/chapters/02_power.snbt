@@ -89,6 +89,40 @@
 			x: 0.0d
 			y: 7.0d
 		}
+
+		{
+			dependencies: ["000000000000100C"]
+			description: ["Подготовь 32 медных слитка для кабелей, компонентов и расширения энергосети."]
+			id: "0000000000001083"
+			icon: "minecraft:copper_ingot"
+			rewards: [{ id: "0000000000003083" type: "xp" xp: 10 }]
+			tasks: [{ count: 32L id: "0000000000002086" item: "minecraft:copper_ingot" type: "item" }]
+			title: "Запас проводников"
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0000000000001009"]
+			description: ["Скрафти 16 обогащённых железных слитков или подготовь эквивалентный запас железа для дальнейшей переработки."]
+			id: "0000000000001084"
+			icon: "minecraft:iron_ingot"
+			rewards: [{ id: "0000000000003084" type: "xp" xp: 10 }]
+			tasks: [{ count: 16L id: "0000000000002087" item: "minecraft:iron_ingot" type: "item" }]
+			title: "Промышленная партия металла"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["000000000000100A"]
+			description: ["Скрафти 8 редстоун-блоков для управляющих цепей и автоматических механизмов."]
+			id: "0000000000001085"
+			icon: "minecraft:redstone_block"
+			rewards: [{ id: "0000000000003085" type: "xp" xp: 15 }]
+			tasks: [{ count: 8L id: "0000000000002088" item: "minecraft:redstone_block" only_from_crafting: true type: "item" }]
+			title: "Управляющие компоненты"
+			x: 4.0d
+			y: 7.0d
+		}
 	]
 	title: "Энергетика и производство"
 }
