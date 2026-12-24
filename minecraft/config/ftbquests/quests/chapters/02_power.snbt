@@ -1,0 +1,94 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	description: ["Создавай независимые производственные ветки. Начни с базовой инфраструктуры, затем развивай электричество, переработку и автоматизацию."]
+	filename: "02_power"
+	group: ""
+	icon: "minecraft:redstone"
+	id: "0000000000004001"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0000000000001000"]
+			description: ["Скрафти печь и подготовь площадку под первые машины."]
+			id: "0000000000001007"
+			icon: "minecraft:furnace"
+			rewards: [{ id: "0000000000003007" type: "xp" xp: 5 }]
+			tasks: [{ id: "0000000000002007" item: "minecraft:furnace" only_from_crafting: true type: "item" }]
+			title: "Промышленный фундамент"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000001007"]
+			description: ["Скрафти термоэлектрический генератор Immersive Engineering."]
+			id: "0000000000001008"
+			icon: "immersiveengineering:thermoelectric_generator"
+			rewards: [{ id: "0000000000003008" type: "xp" xp: 5 }]
+			tasks: [{ id: "0000000000002008" item: "immersiveengineering:thermoelectric_generator" only_from_crafting: true type: "item" }]
+			title: "Генерация Immersive Engineering"
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001007"]
+			description: ["Скрафти обогатительную камеру Mekanism для первичной переработки руды."]
+			id: "0000000000001009"
+			icon: "mekanism:enrichment_chamber"
+			rewards: [{ id: "0000000000003009" type: "xp" xp: 5 }]
+			tasks: [{ id: "0000000000002009" item: "mekanism:enrichment_chamber" only_from_crafting: true type: "item" }]
+			title: "Переработка Mekanism"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001007"]
+			description: ["Скрафти воздушный компрессор PneumaticCraft и начни работать со сжатым воздухом."]
+			id: "000000000000100A"
+			icon: "pneumaticcraft:air_compressor"
+			rewards: [{ id: "000000000000300A" type: "xp" xp: 5 }]
+			tasks: [{ id: "000000000000200A" item: "pneumaticcraft:air_compressor" only_from_crafting: true type: "item" }]
+			title: "Пневматическая система"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001007"]
+			description: ["Скрафти компьютер CC: Tweaked — основу для программируемого управления базой."]
+			id: "000000000000100B"
+			icon: "computercraft:computer_normal"
+			rewards: [{ id: "000000000000300B" type: "xp" xp: 5 }]
+			tasks: [{ id: "000000000000200B" item: "computercraft:computer_normal" only_from_crafting: true type: "item" }]
+			title: "Компьютерный узел"
+			x: 7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0000000000001007"]
+			description: ["Собери 16 редстоунов и 16 железных слитков для расширения и обслуживания энергосети."]
+			id: "000000000000100C"
+			icon: "minecraft:redstone"
+			rewards: [{ id: "000000000000300C" type: "xp" xp: 5 }]
+			tasks: [
+				{ count: 16L id: "000000000000200C" item: "minecraft:redstone" type: "item" }
+				{ count: 16L id: "0000000000002100" item: "minecraft:iron_ingot" type: "item" }
+			]
+			title: "Электрический резерв"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0000000000001008"]
+			description: ["Скрафти 4 блока железа для расширения производственной площадки и создания резервных компонентов."]
+			id: "000000000000100D"
+			icon: "minecraft:iron_block"
+			rewards: [{ id: "000000000000300D" type: "xp" xp: 15 }]
+			tasks: [{ count: 4L id: "000000000000200D" item: "minecraft:iron_block" only_from_crafting: true type: "item" }]
+			title: "Промышленный запас"
+			x: 0.0d
+			y: 7.0d
+		}
+	]
+	title: "Энергетика и производство"
+}
