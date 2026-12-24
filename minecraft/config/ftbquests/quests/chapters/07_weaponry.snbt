@@ -1,15 +1,10 @@
 {
 	default_hide_dependency_lines: false
 	default_quest_shape: "circle"
+	description: ["От простого оружия до огнестрела. Создавай собственное снаряжение, находи оружие в военных объектах и обеспечивай его боеприпасами."]
 	filename: "07_weaponry"
 	group: ""
-	icon: {
-		Count: 1
-		id: "minecraft:crossbow"
-		tag: {
-			Damage: 0
-		}
-	}
+	icon: "minecraft:crossbow"
 	id: "0000000000004006"
 	order_index: 6
 	quest_links: [ ]
@@ -18,23 +13,9 @@
 			dependencies: ["0000000000001000"]
 			description: ["Скрафти каменный меч и подготовься к первой обороне."]
 			id: "0000000000001029"
-			rewards: [{
-				id: "0000000000003029"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				id: "0000000000002029"
-				item: {
-					Count: 1
-					id: "minecraft:stone_sword"
-					tag: {
-						Damage: 0
-					}
-				}
-				only_from_crafting: true
-				type: "item"
-			}]
+			icon: "minecraft:stone_sword"
+			rewards: [{ id: "0000000000003029" type: "xp" xp: 5 }]
+			tasks: [{ id: "0000000000002029" item: { Count: 1 id: "minecraft:stone_sword" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Первое оружие"
 			x: 0.0d
 			y: 0.0d
@@ -43,23 +24,9 @@
 			dependencies: ["0000000000001029"]
 			description: ["Скрафти лук для тихой и экономной охоты."]
 			id: "000000000000102A"
-			rewards: [{
-				id: "000000000000302A"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				id: "000000000000202A"
-				item: {
-					Count: 1
-					id: "minecraft:bow"
-					tag: {
-						Damage: 0
-					}
-				}
-				only_from_crafting: true
-				type: "item"
-			}]
+			icon: "minecraft:bow"
+			rewards: [{ id: "000000000000302A" type: "xp" xp: 5 }]
+			tasks: [{ id: "000000000000202A" item: { Count: 1 id: "minecraft:bow" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Лук и стрелы"
 			x: -4.0d
 			y: 2.0d
@@ -68,23 +35,9 @@
 			dependencies: ["0000000000001029"]
 			description: ["Скрафти арбалет для более мощных одиночных выстрелов."]
 			id: "000000000000102B"
-			rewards: [{
-				id: "000000000000302B"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				id: "000000000000202B"
-				item: {
-					Count: 1
-					id: "minecraft:crossbow"
-					tag: {
-						Damage: 0
-					}
-				}
-				only_from_crafting: true
-				type: "item"
-			}]
+			icon: "minecraft:crossbow"
+			rewards: [{ id: "000000000000302B" type: "xp" xp: 5 }]
+			tasks: [{ id: "000000000000202B" item: { Count: 1 id: "minecraft:crossbow" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Арбалет"
 			x: 0.0d
 			y: 2.0d
@@ -93,17 +46,9 @@
 			dependencies: ["0000000000001029"]
 			description: ["Найди 16 единиц пороха. Он пригодится для боеприпасов и взрывчатых средств."]
 			id: "000000000000102C"
-			rewards: [{
-				id: "000000000000302C"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				count: 16L
-				id: "000000000000202C"
-				item: "minecraft:gunpowder"
-				type: "item"
-			}]
+			icon: "minecraft:gunpowder"
+			rewards: [{ id: "000000000000302C" type: "xp" xp: 5 }]
+			tasks: [{ count: 16L id: "000000000000202C" item: "minecraft:gunpowder" type: "item" }]
 			title: "Пороховой запас"
 			x: 4.0d
 			y: 2.0d
@@ -112,16 +57,9 @@
 			dependencies: ["0000000000001029"]
 			description: ["Найди любое базовое оружие TaCZ в сундуках, военных структурах или других источниках добычи."]
 			id: "000000000000102D"
-			rewards: [{
-				id: "000000000000302D"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				id: "000000000000202D"
-				item: "tacz:modern_kinetic_gun"
-				type: "item"
-			}]
+			icon: "tacz:modern_kinetic_gun"
+			rewards: [{ id: "000000000000302D" type: "xp" xp: 5 }]
+			tasks: [{ id: "000000000000202D" item: "tacz:modern_kinetic_gun" type: "item" }]
 			title: "Найденный огнестрел"
 			x: 8.0d
 			y: 2.0d
@@ -130,17 +68,9 @@
 			dependencies: ["000000000000102D"]
 			description: ["Собери 64 единицы боеприпасов TaCZ. Следи за запасом патронов перед каждой экспедицией."]
 			id: "000000000000102E"
-			rewards: [{
-				id: "000000000000302E"
-				type: "xp"
-				xp: 5
-			}]
-			tasks: [{
-				count: 64L
-				id: "000000000000202E"
-				item: "tacz:ammo"
-				type: "item"
-			}]
+			icon: "tacz:ammo"
+			rewards: [{ id: "000000000000302E" type: "xp" xp: 5 }]
+			tasks: [{ count: 64L id: "000000000000202E" item: "tacz:ammo" type: "item" }]
 			title: "Боекомплект"
 			x: 8.0d
 			y: 4.0d
@@ -149,23 +79,9 @@
 			dependencies: ["000000000000102A"]
 			description: ["Скрафти щит для защиты при зачистке объекта."]
 			id: "000000000000102F"
-			rewards: [{
-				id: "000000000000302F"
-				type: "xp"
-				xp: 15
-			}]
-			tasks: [{
-				id: "000000000000202F"
-				item: {
-					Count: 1
-					id: "minecraft:shield"
-					tag: {
-						Damage: 0
-					}
-				}
-				only_from_crafting: true
-				type: "item"
-			}]
+			icon: "minecraft:shield"
+			rewards: [{ id: "000000000000302F" type: "xp" xp: 15 }]
+			tasks: [{ id: "000000000000202F" item: { Count: 1 id: "minecraft:shield" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Подготовка к штурму"
 			x: 0.0d
 			y: 4.0d
