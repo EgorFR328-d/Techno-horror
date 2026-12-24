@@ -1,0 +1,322 @@
+#Show debug HUD (inputs, scheme, vehicle attitude)
+debug_hud = false
+
+#Control scheme settings
+[control]
+	#Fixed-wing control scheme: YAW_BIRD (stock), ROLL_BIRD (mouse roll + A/D yaw), ROLL_YAW_HYBRID, CUSTOM
+	#Allowed Values: YAW_BIRD, ROLL_BIRD, ROLL_YAW_HYBRID, CUSTOM
+	aircraft_scheme = "ROLL_BIRD"
+	#Helicopter control scheme: same values as aircraft
+	#Allowed Values: YAW_BIRD, ROLL_BIRD, ROLL_YAW_HYBRID, CUSTOM
+	helicopter_scheme = "ROLL_BIRD"
+	#Invert pitch channel
+	invert_pitch = false
+	#Invert roll channel
+	invert_roll = false
+	#Invert yaw channel
+	invert_yaw = false
+	#Invert mouse Y (pitch axis when sourced from mouse)
+	invert_mouse_y = false
+	#Range: 0.1 ~ 5.0
+	pitch_gain = 1.0
+	#Range: 0.1 ~ 5.0
+	roll_gain = 1.0
+	#Range: 0.1 ~ 5.0
+	yaw_gain = 1.0
+	#Fraction of the server max yaw rate used by the client (0.0~1.0)
+	#Range: 0.0 ~ 1.0
+	yaw_sensitivity = 0.7
+	#Range: 0.0 ~ 1.0
+	hybrid_mouse_yaw = 0.25
+
+	#Only used when the scheme is CUSTOM
+	[control.custom]
+		#Allowed Values: MOUSE_X, MOUSE_Y, KEYS
+		pitch_source = "MOUSE_Y"
+		#Allowed Values: MOUSE_X, MOUSE_Y, KEYS
+		roll_source = "MOUSE_X"
+		#Allowed Values: MOUSE_X, MOUSE_Y, KEYS
+		yaw_source = "KEYS"
+
+#Input feel
+[input]
+	#Mouse input model: RATE (delta = rate, stock-like) or STICK (accumulated virtual stick with auto-center)
+	#Allowed Values: RATE, STICK
+	input_mode = "STICK"
+	#STICK mode: seconds for the virtual stick to center itself (0 = never center)
+	#Range: 0.0 ~ 5.0
+	stick_center_time = 0.6
+	#STICK mode: mouse movement -> stick deflection gain
+	#Range: 0.1 ~ 5.0
+	stick_gain = 1.0
+	#Mouse sensitivity for control channels (percent)
+	#Range: 10 ~ 300
+	mouse_sensitivity = 100
+	#Smoothing time in seconds (0 = raw input)
+	#Range: 0.0 ~ 1.0
+	smoothing = 0.04
+	#Roll-only smoothing time in seconds; shorter = crisper roll
+	#Range: 0.0 ~ 1.0
+	roll_smoothing = 0.02
+	#Input deadzone (0~0.5)
+	#Range: 0.0 ~ 0.5
+	deadzone = 0.02
+
+#Dynamic third-person camera
+[camera]
+	enabled = true
+	#Allowed Values: BATTLEFIELD, DELTA, WARTHUNDER, VANILLA, CUSTOM
+	preset = "BATTLEFIELD"
+	#Yaw camera lag in seconds (bigger = more lag)
+	#Range: 0.0 ~ 1.0
+	lag_yaw = 0.1
+	#Pitch camera lag in seconds
+	#Range: 0.0 ~ 1.0
+	lag_pitch = 0.08
+	#Legacy roll cam inertia (fallback when Sticky roll follow is disabled)
+	#Range: 0.0 ~ 0.5
+	lag_roll = 0.1
+	#Fixed-wing Sticky roll follow: camera roll and position rotate with the aircraft
+	roll_airplane_enabled = true
+	#Fixed-wing roll coupling: 0 = legacy behavior, 1 = full Sticky roll follow
+	#Range: 0.0 ~ 1.0
+	roll_airplane_coupling = 1.0
+	#Fixed-wing Sticky roll spring lag in seconds
+	#Range: 0.0 ~ 0.5
+	roll_airplane_lag = 0.1
+	#Helicopter Sticky roll follow: camera roll and position rotate with the aircraft
+	roll_helicopter_enabled = true
+	#Helicopter roll coupling: 0 = legacy behavior, 1 = full Sticky roll follow
+	#Range: 0.0 ~ 1.0
+	roll_helicopter_coupling = 1.0
+	#Helicopter Sticky roll spring lag in seconds
+	#Range: 0.0 ~ 0.5
+	roll_helicopter_lag = 0.1
+	#Sticky roll event composition mode (calibration): 0=compensated, 1=direct, 2=reverse, 3=negative
+	#Range: 0 ~ 3
+	sticky_roll_mode = 1
+	#Legacy rigid Sticky camera (no longer drives the active camera; still suppresses old FOV behavior when combined with roll_airplane_enabled)
+	sticky_rigid = false
+	#Turn lag in seconds: camera offset = angular rate (deg/s) * this value, so turning left makes the camera trail to the right (0~0.6)
+	#Range: 0.0 ~ 0.6
+	lead = 0.22
+	#Invert turn-lag direction (true = turning left trails to the left instead)
+	turn_lag_invert = false
+	#Invert vertical (pitch) turn-lag direction
+	turn_lag_invert_pitch = false
+	#Speed based FOV gain (0~0.5); fixed-wing and rotorcraft when helicopter_fov_enabled=true
+	#Range: 0.0 ~ 0.5
+	fov_gain = 0.1
+	#Third-person flight base FOV in degrees; 0 = use the Minecraft FOV setting
+	#Range: 0.0 ~ 130.0
+	tps_fov = 0.0
+	#Apply third-person FOV (tps_fov + speed FOV) to rotorcraft as well (default false = keep old/stock rotorcraft FOV)
+	helicopter_fov_enabled = false
+	#Dynamic fixed-wing camera boom: blend from body forward (0) to velocity vector (1)
+	#Range: 0.0 ~ 1.0
+	path_blend = 0.35
+	#Dynamic fixed-wing camera look target offset along flight direction, in blocks (0 = aircraft center)
+	#Range: 0.0 ~ 8.0
+	look_ahead = 0.0
+	#Dynamic camera roll follow ratio used by PARTIAL mode, for fixed-wing and rotorcraft (0 = horizon stable, 1 = full body roll)
+	#Range: 0.0 ~ 1.0
+	bank_follow = 0.35
+	#Dynamic fixed-wing camera roll follow mode: HORIZON = BF6-style horizon stable, PARTIAL = use bank_follow, BODY = Delta-style full body roll
+	#Allowed Values: HORIZON, PARTIAL, BODY
+	roll_follow_mode = "PARTIAL"
+	#Dynamic rotorcraft camera roll follow mode: HORIZON (default, keeps stock-like horizon), PARTIAL = use bank_follow, BODY = full body roll
+	#Allowed Values: HORIZON, PARTIAL, BODY
+	helicopter_roll_follow_mode = "HORIZON"
+	#Center the third-person camera on the aircraft centerline (1 = center, 0 = keep vehicle's stock lateral offset)
+	#Range: 0.0 ~ 1.0
+	center_lateral = 1.0
+	#Spring-arm camera position lag in seconds: camera offset around the aircraft trails when yawing/rolling (0~0.3)
+	#Range: 0.0 ~ 0.3
+	position_lag = 0.08
+	#Adaptive damping: shrink camera lag when yaw/roll angular speed is high (0 = fixed damping, 1~3 = more agile)
+	#Range: 0.0 ~ 5.0
+	adaptive_gain = 1.5
+	#Spring damping ratio: 1.0 = critically damped, below 1 = slightly bouncy, above 1 = stiffer
+	#Range: 0.5 ~ 1.5
+	spring_damping = 0.9
+	#Angular-rate low-pass time in seconds; higher = softer onset, less instant camera kick (0~0.3)
+	#Range: 0.0 ~ 0.3
+	rate_smoothing = 0.1
+	#Soft turn-offset limit: 0 = hard clamp, 1 = tanh compression near the maximum offset
+	#Range: 0.0 ~ 1.0
+	soft_limit = 1.0
+	#Global third-person view mode
+	#Allowed Values: NATIVE, CENTERED_FOLLOW, CENTERED_DYNAMIC
+	global_view_mode = "CENTERED_DYNAMIC"
+	#Fixed-wing third-person view mode (FOLLOW_GLOBAL uses the global mode)
+	#Allowed Values: FOLLOW_GLOBAL, NATIVE, CENTERED_FOLLOW, CENTERED_DYNAMIC
+	airplane_view_mode = "FOLLOW_GLOBAL"
+	#Helicopter third-person view mode (FOLLOW_GLOBAL uses the global mode)
+	#Allowed Values: FOLLOW_GLOBAL, NATIVE, CENTERED_FOLLOW, CENTERED_DYNAMIC
+	helicopter_view_mode = "FOLLOW_GLOBAL"
+	#Orthogonal YawChannel gain in degrees per input unit; negative reverses the trail
+	#Range: -8.0 ~ 8.0
+	channel_yaw_gain = 2.5
+	#Orthogonal YawChannel smoothing time in seconds
+	#Range: 0.0 ~ 0.5
+	channel_yaw_lag = 0.12
+	#Orthogonal RollChannel gain in degrees per input unit; negative reverses the trail
+	#Range: -8.0 ~ 8.0
+	channel_roll_gain = 1.5
+	#Orthogonal RollChannel smoothing time in seconds
+	#Range: 0.0 ~ 0.5
+	channel_roll_lag = 0.12
+	#Orthogonal PitchChannel gain in degrees per input unit
+	#Range: -8.0 ~ 8.0
+	channel_pitch_gain = 1.0
+	#Orthogonal PitchChannel smoothing time in seconds
+	#Range: 0.0 ~ 0.5
+	channel_pitch_lag = 0.12
+	#Invert the camera YawChannel movement
+	camera_invert_yaw = false
+	#Invert the camera RollChannel movement
+	camera_invert_roll = false
+	#Follow mode hard rotation: lock the camera to the aircraft body axes; false lets CENTER/PARALLEL aim apply
+	follow_hard_rotation = true
+	#Fixed-wing SW_OVERRIDE hard-follow camera height offset in blocks (not used by INDEPENDENT or rotorcraft)
+	#Range: 0.0 ~ 6.0
+	hard_follow_height = 1.0
+	#Camera aim mode: CENTER = center + input offsets; CENTER_STRICT = strict center; PARALLEL = body axis (dynamic channel yaw/pitch ignored)
+	#Allowed Values: CENTER, CENTER_STRICT, PARALLEL
+	aim_mode = "CENTER"
+	#Fixed-wing camera position backend
+	#Allowed Values: INDEPENDENT, SW_OVERRIDE
+	fixed_wing_backend = "INDEPENDENT"
+	#Fixed-wing independent camera distance in blocks
+	#Range: 4.0 ~ 80.0
+	fixed_wing_distance = 18.0
+	#Fixed-wing independent camera height in blocks
+	#Range: 0.0 ~ 12.0
+	fixed_wing_height = 2.0
+	#Invert the camera PitchChannel movement
+	camera_invert_pitch = false
+	#Camera distance mode: EXTRA = stock distance + extra; TOTAL = target total distance
+	#Allowed Values: EXTRA, TOTAL
+	distance_mode = "EXTRA"
+	#Fixed-wing extra TPS camera distance in blocks
+	#Range: 0.0 ~ 30.0
+	airplane_distance_extra = 9.0
+	#Helicopter extra TPS camera distance in blocks
+	#Range: 0.0 ~ 30.0
+	helicopter_distance_extra = 3.0
+	#Fixed-wing target total TPS camera distance in blocks
+	#Range: 4.0 ~ 80.0
+	airplane_distance_total = 20.0
+	#Helicopter target total TPS camera distance in blocks
+	#Range: 4.0 ~ 80.0
+	helicopter_distance_total = 12.0
+	#Clamp the TPS camera distance with a world ray collision check
+	distance_collision = true
+	#TPS camera distance smoothing time in seconds
+	#Range: 0.0 ~ 0.5
+	distance_smooth = 0.12
+	#Use the isolated OffsetController for yaw/pitch dynamics (A/B toggle)
+	offset_engine_v2 = true
+	#Use the new from-scratch dynamic camera engine
+	dynamic_camera_engine_v3 = true
+	#Maximum recenter speed in degrees per second
+	#Range: 5.0 ~ 90.0
+	recenter_max_speed = 20.0
+	#Maximum recenter duration in seconds
+	#Range: 0.25 ~ 3.0
+	recenter_max_time = 1.0
+	#Recenter buffer in seconds: after releasing yaw/pitch, ease back with a slow-fast-slow curve
+	#Range: 0.05 ~ 0.6
+	recenter_time = 0.25
+	#Enable the center recenter behavior
+	recenter_enabled = true
+	#Delay in seconds after input becomes neutral before recenter starts
+	#Range: 0.0 ~ 1.0
+	recenter_delay = 0.1
+	#Base radius of the recenter error circle in degrees
+	#Range: 0.0 ~ 1.5
+	recenter_radius = 0.35
+	#Extra recenter radius from speed (0~1)
+	#Range: 0.0 ~ 1.0
+	recenter_speed_gain = 0.3
+	#Extra recenter radius from yaw/roll activity (0~1)
+	#Range: 0.0 ~ 1.0
+	recenter_activity_gain = 0.25
+	#Hysteresis radius for starting/stopping recenter (degrees)
+	#Range: 0.0 ~ 1.0
+	recenter_hysteresis = 0.2
+	#Seconds with no input before the residual error circle slowly shrinks to zero
+	#Range: 0.0 ~ 5.0
+	recenter_idle_settle = 1.5
+	#Edge error-circle base radius in normalized units (1 = maximum offset)
+	#Range: 0.0 ~ 0.12
+	edge_radius = 0.03
+	#Extra edge error radius from speed
+	#Range: 0.0 ~ 0.08
+	edge_speed_gain = 0.03
+	#Extra edge error radius from yaw/roll activity
+	#Range: 0.0 ~ 0.08
+	edge_activity_gain = 0.03
+	#Normalized edge zone where predictive braking starts
+	#Range: 0.05 ~ 0.6
+	edge_brake_zone = 0.3
+	#Predictive edge braking strength
+	#Range: 0.0 ~ 2.0
+	edge_brake = 1.0
+	#Predictive edge braking lookahead in seconds
+	#Range: 0.0 ~ 0.2
+	edge_lookahead = 0.1
+	#Edge braking release/onset smoothing time in seconds
+	#Range: 0.05 ~ 0.5
+	edge_brake_release = 0.15
+	#Edge braking hysteresis in normalized radius
+	#Range: 0.0 ~ 0.15
+	edge_brake_hysteresis = 0.03
+	#How much edge braking scales down max speed: 0 = damping only, 0.75 = strong
+	#Range: 0.0 ~ 0.75
+	edge_speed_limit = 0.0
+	#Extra third-person camera distance per speed unit (0~2)
+	#Range: 0.0 ~ 2.0
+	distance_gain = 0.5
+	#Scale of camera dynamics while aiming/zooming (0~1)
+	#Range: 0.0 ~ 1.0
+	ads_scale = 0.35
+	#Draw an extra marker at the projected nose/gun direction (debug/aim aid)
+	nose_marker = false
+	#Replace the third-person vehicle crosshair with the projected nose/gun reticle
+	replace_crosshair = false
+	#Camera roll follow ratio: 1.0 = stock, 0.0 = camera does not roll with the aircraft, 0.7 = reduced
+	#Range: 0.0 ~ 1.5
+	roll_ratio = 1.0
+	#Also apply camera dynamics in first person
+	first_person = false
+
+	#First-person / ADS zoom camera settings (independent from third-person)
+	[camera.first_person_cam]
+		#First-person yaw smoothing in seconds
+		#Range: 0.0 ~ 0.5
+		lag_yaw = 0.03
+		#First-person pitch smoothing in seconds
+		#Range: 0.0 ~ 0.5
+		lag_pitch = 0.03
+		#First-person turn lag in seconds (0 = no reverse offset)
+		#Range: 0.0 ~ 0.3
+		turn_lag = 0.0
+		#First-person roll inertia in seconds
+		#Range: 0.0 ~ 0.3
+		roll_lag = 0.0
+		#First-person position spring in seconds (normally 0)
+		#Range: 0.0 ~ 0.2
+		position_lag = 0.0
+		#First-person adaptive damping gain (0 = fixed)
+		#Range: 0.0 ~ 3.0
+		adaptive_gain = 0.0
+
+#Per-tick gameplay telemetry for the DSH sbw-telemetry plugin
+[telemetry]
+	#Record flight/camera parameters to run/sbwcontrol-telemetry/*.jsonl
+	enabled = false
+	#Telemetry sample interval in ticks (1 = every tick)
+	#Range: 1 ~ 20
+	interval_ticks = 1
+

@@ -31,15 +31,11 @@
   },
   "minecraft:adventure/adventuring_time": {
     "criteria": {
+      "minecraft:beach": "2026-12-24 12:26:28 +0900",
+      "minecraft:river": "2026-12-24 12:26:23 +0900",
       "minecraft:plains": "2026-12-24 12:09:25 +0900"
     },
     "done": false
-  },
-  "superbwarfare:main/physics_excalibur": {
-    "criteria": {
-      "0": "2026-12-24 12:16:06 +0900"
-    },
-    "done": true
   },
   "superbwarfare:main/super_container": {
     "criteria": {
@@ -47,9 +43,27 @@
     },
     "done": true
   },
+  "superbwarfare:main/physics_excalibur": {
+    "criteria": {
+      "0": "2026-12-24 12:16:06 +0900"
+    },
+    "done": true
+  },
   "man:feelingwatched": {
     "criteria": {
       "feelingwatched_0": "2026-12-24 12:17:52 +0900"
+    },
+    "done": true
+  },
+  "superbwarfare:recipes/misc/functional_perk_data_chip_from_blueprint": {
+    "criteria": {
+      "has_perk/researchable/functional": "2026-12-24 12:27:59 +0900"
+    },
+    "done": true
+  },
+  "superbwarfare:recipes/misc/functional_perk_data_chip_from_blueprint_boost": {
+    "criteria": {
+      "has_perk/researchable/functional": "2026-12-24 12:27:59 +0900"
     },
     "done": true
   },

@@ -1,0 +1,44 @@
+#Drop control input after this many ticks without a packet
+#Range: 1 ~ 100
+input_timeout_ticks = 5
+log_apply = false
+
+#Which control schemes the server allows
+[allowed]
+	roll_bird = true
+	roll_yaw_hybrid = true
+	custom = true
+
+#Which vehicle types the server applies the custom control channels to
+[apply]
+	airplane = true
+	helicopter = true
+
+#Server-side input scaling (tune when flight feel is too weak/strong)
+[scaling]
+	#pitch channel -> mouseMoveSpeedY (pitch rate = pitchSpeed * clamp(0.1~0.2 * value))
+	#Range: 0.1 ~ 64.0
+	pitch_scale = 20.0
+	#Helicopter mouse roll -> deltaRot (higher = faster/crisper roll)
+	#Range: 0.1 ~ 20.0
+	roll_scale = 4.5
+	#Helicopter maximum yaw rate in deg/s; fixed-wing uses fixed_wing_yaw_rate
+	#Range: 0.0 ~ 180.0
+	max_yaw_rate = 75.0
+	#Fixed-wing A/D yaw target in deg/s; actual rate follows SW native yawLimit (speed/bank dependent)
+	#Range: 0.0 ~ 180.0
+	fixed_wing_yaw_rate = 45.0
+	#Fixed-wing mouse roll -> deltaRot multiplier
+	#Range: 0.1 ~ 20.0
+	fixed_wing_roll_scale = 3.0
+	#Automatically hold SW sprint/afterburner while fixed-wing forward input is held in the air
+	fixed_wing_auto_sprint = true
+	#Fixed-wing maximum nose-up pitch in degrees (input envelope, not a direct state write)
+	#Range: 0.0 ~ 90.0
+	fixed_wing_max_pitch = 45.0
+	#Degrees before max pitch where nose-up input starts fading out
+	#Range: 0.0 ~ 30.0
+	fixed_wing_pitch_soft_zone = 10.0
+	#When nose-up pitch exceeds the limit, add a nose-down correction through input
+	fixed_wing_auto_pitch_return = true
+
