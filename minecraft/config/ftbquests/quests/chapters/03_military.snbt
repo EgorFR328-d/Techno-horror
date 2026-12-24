@@ -4,7 +4,7 @@
 	description: ["Разведывай заброшенные военные объекты, готовь экспедиции и возвращайся с полезными трофеями. Военная ветка не требует завершения всей промышленной линии."]
 	filename: "03_military"
 	group: ""
-	icon: "superbwarfare:vehicle_assembling_table"
+	icon: "minecraft:compass"
 	id: "0000000000004002"
 	order_index: 2
 	quest_links: [ ]
