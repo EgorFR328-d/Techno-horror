@@ -4,7 +4,7 @@
 	description: ["Подготовь автономную базу и запас ресурсов на случай длительного кризиса. Это набор сложных независимых целей, а не обязательная линейная концовка."]
 	filename: "06_last_stand"
 	group: ""
-	icon: "superbwarfare:large_battery_pack"
+	icon: "minecraft:diamond"
 	id: "0000000000004005"
 	order_index: 5
 	quest_links: [ ]
