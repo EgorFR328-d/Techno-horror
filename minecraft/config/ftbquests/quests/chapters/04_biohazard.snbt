@@ -13,7 +13,7 @@
 			dependencies: ["0000000000001000"]
 			description: ["Убей 10 обычных зомби. Избегай затяжного боя без укрытия и запасного оружия."]
 			id: "0000000000001015"
-			icon: "superbwarfare:armor_plate"
+			icon: "minecraft:rotten_flesh"
 			rewards: [{ id: "0000000000003015" type: "xp" xp: 5 }]
 			tasks: [{ entity: "minecraft:zombie" id: "0000000000002015" type: "kill" value: 10L }]
 			title: "Первый контакт"
@@ -24,7 +24,7 @@
 			dependencies: ["0000000000001015"]
 			description: ["Собери 16 единиц гнилой плоти для изучения и дальнейшего использования."]
 			id: "0000000000001016"
-			icon: "superbwarfare:steel_ingot"
+			icon: "minecraft:rotten_flesh"
 			rewards: [{ id: "0000000000003016" type: "xp" xp: 5 }]
 			tasks: [{ count: 16L id: "0000000000002016" item: "minecraft:rotten_flesh" type: "item" }]
 			title: "Сбор заражённых останков"
@@ -35,7 +35,7 @@
 			dependencies: ["0000000000001015"]
 			description: ["Скрафти железный нагрудник для защиты во время вылазок."]
 			id: "0000000000001017"
-			icon: "superbwarfare:ammo_box"
+			icon: "minecraft:iron_chestplate"
 			rewards: [{ id: "0000000000003017" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002017" item: { Count: 1 id: "minecraft:iron_chestplate" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Защита от укусов"
@@ -46,7 +46,7 @@
 			dependencies: ["0000000000001015"]
 			description: ["Убей 5 пауков и собери материалы для более опасных ночных вылазок."]
 			id: "0000000000001018"
-			icon: "superbwarfare:battery"
+			icon: "minecraft:spider_eye"
 			rewards: [{ id: "0000000000003018" type: "xp" xp: 5 }]
 			tasks: [{ entity: "minecraft:spider" id: "0000000000002018" type: "kill" value: 5L }]
 			title: "Ночная угроза"
@@ -57,7 +57,7 @@
 			dependencies: ["0000000000001016"]
 			description: ["Собери 8 бутылок для маркировки и хранения исследовательских образцов."]
 			id: "0000000000001019"
-			icon: "superbwarfare:medical_kit"
+			icon: "minecraft:glass_bottle"
 			rewards: [{ id: "0000000000003019" type: "xp" xp: 5 }]
 			tasks: [{ count: 8L id: "0000000000002019" item: "minecraft:glass_bottle" type: "item" }]
 			title: "Карантинный запас"
@@ -68,7 +68,7 @@
 			dependencies: ["0000000000001018"]
 			description: ["Доберись до Нижнего мира. Используй портал как проверку готовности к экспедициям в особо опасные области."]
 			id: "000000000000101A"
-			icon: "superbwarfare:armor_plate"
+			icon: "minecraft:obsidian"
 			rewards: [{ id: "000000000000301A" type: "xp" xp: 5 }]
 			tasks: [{ dimension: "minecraft:the_nether" id: "000000000000201A" type: "dimension" }]
 			title: "Опасная зона"
@@ -79,7 +79,7 @@
 			dependencies: ["000000000000101A"]
 			description: ["Найди 4 стержня ифрита в Нижнем мире для создания продвинутых средств."]
 			id: "000000000000101B"
-			icon: "superbwarfare:steel_ingot"
+			icon: "minecraft:blaze_rod"
 			rewards: [{ id: "000000000000301B" type: "xp" xp: 15 }]
 			tasks: [{ count: 4L id: "000000000000201B" item: "minecraft:blaze_rod" type: "item" }]
 			title: "Материалы для исследования"
@@ -91,7 +91,7 @@
 			dependencies: ["0000000000001017"]
 			description: ["Убей 20 зомби. Используй броню и не допускай окружения."]
 			id: "0000000000001089"
-			icon: "superbwarfare:ammo_box"
+			icon: "minecraft:rotten_flesh"
 			rewards: [{ id: "0000000000003089" type: "xp" xp: 15 }]
 			tasks: [{ entity: "minecraft:zombie" id: "000000000000208D" type: "kill" value: 20L }]
 			title: "Усиление заражения"
@@ -102,7 +102,7 @@
 			dependencies: ["0000000000001019"]
 			description: ["Собери 16 паучьих глаз и 16 костей для дальнейших исследований и приготовления расходных средств."]
 			id: "000000000000108A"
-			icon: "superbwarfare:battery"
+			icon: "minecraft:spider_eye"
 			rewards: [{ id: "000000000000308A" type: "xp" xp: 10 }]
 			tasks: [
 				{ count: 16L id: "000000000000208E" item: "minecraft:spider_eye" type: "item" }
@@ -116,7 +116,7 @@
 			dependencies: ["000000000000101B"]
 			description: ["Добудь 8 светопыли и 4 магмовых крема в Нижнем мире. Работай быстро и заранее подготовь путь отхода."]
 			id: "000000000000108B"
-			icon: "superbwarfare:medical_kit"
+			icon: "minecraft:glowstone_dust"
 			rewards: [{ id: "000000000000308B" type: "xp" xp: 20 }]
 			tasks: [
 				{ count: 8L id: "0000000000002090" item: "minecraft:glowstone_dust" type: "item" }
