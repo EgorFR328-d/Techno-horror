@@ -4,7 +4,7 @@
 	description: ["Первые дни кризиса. Обустрой укрытие, обеспечь себя едой и подготовь снаряжение. Ветки можно проходить параллельно."]
 	filename: "01_survival"
 	group: ""
-	icon: "superbwarfare:steel_ingot"
+	icon: "minecraft:crafting_table"
 	id: "0000000000004000"
 	order_index: 0
 	quest_links: [ ]
