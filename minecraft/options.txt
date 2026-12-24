@@ -126,7 +126,7 @@ key_key.mhwarfare.backpack:key.keyboard.x
 key_key.mhwarfare.chest_rig:key.keyboard.f9
 key_key.mhwarfare.grenade_wheel:key.keyboard.h
 key_key.mhwarfare.crawl:key.keyboard.c
-key_key.mhwarfare.weapon_reload:key.keyboard.r
+key_key.mhwarfare.weapon_reload:key.keyboard.r:SHIFT
 key_key.mhwarfare.weapon_unload:key.keyboard.i
 key_key.mhwarfare.weapon_safety:key.keyboard.y
 key_key.mhwarfare.weapon_inspect:key.keyboard.b
@@ -286,7 +286,7 @@ key_key.tacz.reload.desc:key.keyboard.r
 key_key.tacz.inspect.desc:key.keyboard.h
 key_key.tacz.fire_select.desc:key.keyboard.g
 key_key.tacz.melee.desc:key.keyboard.v
-key_key.tacz.zoom.desc:key.keyboard.v
+key_key.tacz.zoom.desc:key.mouse.4
 key_key.tacz.interact.desc:key.keyboard.o
 key_key.tacz.refit.desc:key.keyboard.z
 key_key.tacz.open_config.desc:key.keyboard.t:ALT
@@ -308,7 +308,7 @@ key_key.mekanism.key_hud:key.keyboard.h
 key_key.mekanismadditions.voice:key.keyboard.u
 key_key.securitycraft.cameraZoomIn:key.keyboard.equal
 key_key.securitycraft.cameraZoomOut:key.keyboard.minus
-key_key.securitycraft.cameraEmitRedstone:key.keyboard.r
+key_key.securitycraft.cameraEmitRedstone:key.keyboard.r:CONTROL
 key_key.securitycraft.cameraActivateNightVision:key.keyboard.n
 key_key.securitycraft.setDefaultViewingDirection:key.keyboard.u
 key_pneumaticcraft.armor.options:key.keyboard.u
@@ -325,9 +325,10 @@ key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.x:ALT
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_iris.keybind.reload:key.keyboard.r
+key_iris.keybind.reload:key.keyboard.f12
 key_iris.keybind.toggleShaders:key.keyboard.k
 key_iris.keybind.shaderPackSelection:key.keyboard.o
+key_key.ftbquests.keys.quests:key.keyboard.f4
 key_pneumaticcraft.armor.upgrade.fall_protection:key.keyboard.unknown
 key_pneumaticcraft.armor.upgrade.jet_boots.module.hover:key.keyboard.unknown
 key_pneumaticcraft.armor.upgrade.air_conditioning:key.keyboard.unknown
