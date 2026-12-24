@@ -64,7 +64,10 @@
       description: ["Собери 16 редстоунов и 16 железных слитков для расширения и обслуживания энергосети."]
       id: "000000000000100C"
       rewards: [{ id: "000000000000300C" type: "xp" xp: 5 }]
-      tasks: [{ id: "000000000000200C" item: "minecraft:redstone" type: "item" count: 16L  }]
+      tasks: [
+        { id: "000000000000200C" item: "minecraft:redstone" type: "item" count: 16L }
+        { id: "0000000000002100" item: "minecraft:iron_ingot" type: "item" count: 16L }
+      ]
       title: "Электрический резерв"
       x: -2.0d
       y: 5.0d
