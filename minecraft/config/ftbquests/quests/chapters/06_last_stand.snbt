@@ -4,7 +4,7 @@
 	description: ["Подготовь автономную базу и запас ресурсов на случай длительного кризиса. Это набор сложных независимых целей, а не обязательная линейная концовка."]
 	filename: "06_last_stand"
 	group: ""
-	icon: "minecraft:diamond"
+	icon: "minecraft:shulker_box"
 	id: "0000000000004005"
 	order_index: 5
 	quest_links: [ ]
@@ -13,7 +13,7 @@
 			dependencies: ["0000000000001000"]
 			description: ["Найди 8 алмазов для создания высокотехнологичного оборудования и прочного снаряжения."]
 			id: "0000000000001023"
-			icon: "superbwarfare:steel_block"
+			icon: "minecraft:diamond"
 			rewards: [{ id: "0000000000003023" type: "xp" xp: 5 }]
 			tasks: [{ count: 8L id: "0000000000002023" item: "minecraft:diamond" type: "item" }]
 			title: "Алмазный резерв"
@@ -24,7 +24,7 @@
 			dependencies: ["0000000000001023"]
 			description: ["Скрафти эндер-сундук для доступа к важным запасам из удалённых точек."]
 			id: "0000000000001024"
-			icon: "superbwarfare:vehicle_key"
+			icon: "minecraft:ender_chest"
 			rewards: [{ id: "0000000000003024" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002024" item: "minecraft:ender_chest" only_from_crafting: true type: "item" }]
 			title: "Эндер-хранилище"
@@ -35,7 +35,7 @@
 			dependencies: ["0000000000001023"]
 			description: ["Скрафти маяк для обозначения и защиты ключевой территории."]
 			id: "0000000000001025"
-			icon: "superbwarfare:charging_station"
+			icon: "minecraft:beacon"
 			rewards: [{ id: "0000000000003025" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002025" item: "minecraft:beacon" only_from_crafting: true type: "item" }]
 			title: "Источник энергии маяка"
@@ -46,7 +46,7 @@
 			dependencies: ["0000000000001023"]
 			description: ["Собери 4 блока обсидиана для подготовки защищённого энергетического узла."]
 			id: "0000000000001026"
-			icon: "superbwarfare:large_motor"
+			icon: "minecraft:obsidian"
 			rewards: [{ id: "0000000000003026" type: "xp" xp: 5 }]
 			tasks: [{ count: 4L id: "0000000000002026" item: "minecraft:obsidian" type: "item" }]
 			title: "Реакторная инфраструктура"
@@ -57,7 +57,7 @@
 			dependencies: ["0000000000001024"]
 			description: ["Найди или создай 2 незеритовых слитка для высокоуровневого снаряжения."]
 			id: "0000000000001027"
-			icon: "superbwarfare:large_battery_pack"
+			icon: "minecraft:netherite_ingot"
 			rewards: [{ id: "0000000000003027" type: "xp" xp: 5 }]
 			tasks: [{ count: 2L id: "0000000000002027" item: "minecraft:netherite_ingot" type: "item" }]
 			title: "Запас прочности"
@@ -68,7 +68,7 @@
 			dependencies: ["0000000000001024"]
 			description: ["Скрафти шалкеровые ящики для транспортировки боеприпасов и ресурсов."]
 			id: "0000000000001028"
-			icon: "superbwarfare:steel_block"
+			icon: "minecraft:shulker_box"
 			rewards: [{ id: "0000000000003028" type: "xp" xp: 15 }]
 			tasks: [{ count: 2L id: "0000000000002028" item: "minecraft:shulker_box" only_from_crafting: true type: "item" }]
 			title: "Мобильный резерв"
@@ -80,7 +80,7 @@
 			dependencies: ["0000000000001026"]
 			description: ["Собери 16 блоков железа для крупных производственных и оборонительных проектов."]
 			id: "000000000000108F"
-			icon: "superbwarfare:vehicle_key"
+			icon: "minecraft:iron_block"
 			rewards: [{ id: "000000000000308F" type: "xp" xp: 20 }]
 			tasks: [{ count: 16L id: "0000000000002095" item: "minecraft:iron_block" type: "item" }]
 			title: "Стратегический запас металла"
@@ -91,7 +91,7 @@
 			dependencies: ["0000000000001028"]
 			description: ["Подготовь 4 шалкеровых ящика для раздельной транспортировки продовольствия, боеприпасов и технических компонентов."]
 			id: "0000000000001090"
-			icon: "superbwarfare:charging_station"
+			icon: "minecraft:shulker_box"
 			rewards: [{ id: "0000000000003090" type: "xp" xp: 20 }]
 			tasks: [{ count: 4L id: "0000000000002096" item: "minecraft:shulker_box" only_from_crafting: true type: "item" }]
 			title: "Мобильный склад"
@@ -102,7 +102,7 @@
 			dependencies: ["0000000000001025"]
 			description: ["Создай полноценную защищённую базу с источником питания, запасами и контролем периметра. Отметь выполнение после подготовки объекта."]
 			id: "0000000000001091"
-			icon: "superbwarfare:large_motor"
+			icon: "minecraft:shulker_box"
 			rewards: [{ id: "0000000000003091" type: "xp" xp: 25 }]
 			tasks: [{ id: "0000000000002097" type: "checkmark" }]
 			title: "Автономный опорный пункт"
