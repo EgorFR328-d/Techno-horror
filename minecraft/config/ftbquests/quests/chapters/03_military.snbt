@@ -4,7 +4,7 @@
 	description: ["Разведывай заброшенные военные объекты, готовь экспедиции и возвращайся с полезными трофеями. Военная ветка не требует завершения всей промышленной линии."]
 	filename: "03_military"
 	group: ""
-	icon: "minecraft:compass"
+	icon: "superbwarfare:vehicle_assembling_table"
 	id: "0000000000004002"
 	order_index: 2
 	quest_links: [ ]
@@ -13,7 +13,7 @@
 			dependencies: ["0000000000001000"]
 			description: ["Скрафти компас и подготовься отмечать найденные объекты на карте."]
 			id: "000000000000100E"
-			icon: "minecraft:compass"
+			icon: "superbwarfare:steel_block"
 			rewards: [{ id: "000000000000300E" type: "xp" xp: 5 }]
 			tasks: [{ id: "000000000000200E" item: "minecraft:compass" only_from_crafting: true type: "item" }]
 			title: "Подготовка к разведке"
@@ -24,7 +24,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Собери 16 факелов и 8 приготовленных единиц еды для продолжительной вылазки."]
 			id: "000000000000100F"
-			icon: "minecraft:torch"
+			icon: "superbwarfare:large_motor"
 			rewards: [{ id: "000000000000300F" type: "xp" xp: 5 }]
 			tasks: [
 				{ count: 16L id: "000000000000200F" item: "minecraft:torch" type: "item" }
@@ -38,7 +38,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Скрафти железную кирку для вскрытия и разбора препятствий."]
 			id: "0000000000001010"
-			icon: "minecraft:iron_pickaxe"
+			icon: "superbwarfare:medium_armament_module"
 			rewards: [{ id: "0000000000003010" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002010" item: { Count: 1 id: "minecraft:iron_pickaxe" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Инструменты штурмовой группы"
@@ -49,7 +49,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Скрафти железный меч и подготовься к столкновениям на территории объекта."]
 			id: "0000000000001011"
-			icon: "minecraft:iron_sword"
+			icon: "superbwarfare:ammo_box"
 			rewards: [{ id: "0000000000003011" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002011" item: { Count: 1 id: "minecraft:iron_sword" tag: { Damage: 0 } } only_from_crafting: true type: "item" }]
 			title: "Боевой комплект"
@@ -60,7 +60,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Найди любое базовое оружие TaCZ в военном хранилище или другом источнике добычи, затем отметь выполнение вручную."]
 			id: "0000000000001012"
-			icon: "minecraft:crossbow"
+			icon: "superbwarfare:vehicle_key"
 			rewards: [{ id: "0000000000003012" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002012" type: "checkmark" }]
 			title: "Найденное вооружение"
@@ -71,7 +71,7 @@
 			dependencies: ["0000000000001012"]
 			description: ["Найди или подготовь 32 единицы боеприпасов TaCZ."]
 			id: "0000000000001013"
-			icon: "minecraft:gunpowder"
+			icon: "superbwarfare:vehicle_assembling_table"
 			rewards: [{ id: "0000000000003013" type: "xp" xp: 5 }]
 			tasks: [{ count: 32L id: "0000000000002013" item: "tacz:ammo" type: "item" }]
 			title: "Боеприпасы к оружию"
@@ -82,7 +82,7 @@
 			dependencies: ["0000000000001010"]
 			description: ["Вернись с военной вылазки с 8 железными слитками для ремонта и обустройства опорного пункта."]
 			id: "0000000000001014"
-			icon: "minecraft:iron_ingot"
+			icon: "superbwarfare:steel_block"
 			rewards: [{ id: "0000000000003014" type: "xp" xp: 15 }]
 			tasks: [{ count: 8L id: "0000000000002014" item: "minecraft:iron_ingot" type: "item" }]
 			title: "Трофейный запас"
@@ -94,7 +94,7 @@
 			dependencies: ["0000000000001014"]
 			description: ["Собери 16 железных слитков и 8 красной пыли для обустройства временного опорного пункта."]
 			id: "0000000000001086"
-			icon: "minecraft:iron_ingot"
+			icon: "superbwarfare:large_motor"
 			rewards: [{ id: "0000000000003086" type: "xp" xp: 15 }]
 			tasks: [
 				{ count: 16L id: "0000000000002089" item: "minecraft:iron_ingot" type: "item" }
@@ -108,7 +108,7 @@
 			dependencies: ["0000000000001013"]
 			description: ["Подготовь резерв боеприпасов перед повторной вылазкой. Задача засчитывается вручную после пополнения боекомплекта."]
 			id: "0000000000001087"
-			icon: "minecraft:chest"
+			icon: "superbwarfare:medium_armament_module"
 			rewards: [{ id: "0000000000003087" type: "xp" xp: 15 }]
 			tasks: [{ id: "000000000000208B" type: "checkmark" }]
 			title: "Резерв боеприпасов"
@@ -119,12 +119,87 @@
 			dependencies: ["0000000000001086"]
 			description: ["Закрепи найденную территорию: подготовь освещение, укрытие и запасные хранилища. Отметь выполнение после обустройства позиции."]
 			id: "0000000000001088"
-			icon: "minecraft:campfire"
+			icon: "superbwarfare:ammo_box"
 			rewards: [{ id: "0000000000003088" type: "xp" xp: 20 }]
 			tasks: [{ id: "000000000000208C" type: "checkmark" }]
 			title: "Закрепление территории"
 			x: 0.0d
 			y: 10.0d
+		}
+
+		{
+			dependencies: ["0000000000001014"]
+			description: ["Собери Vehicle Assembling Table — специальный верстак Superb Warfare. Именно в нём выбирается чертёж и комплектуются детали для создания техники."]
+			id: "0000000000001095"
+			icon: "superbwarfare:vehicle_assembling_table"
+			rewards: [{ id: "0000000000003095" type: "xp" xp: 20 }]
+			tasks: [{ id: "000000000000209C" item: "superbwarfare:vehicle_assembling_table" only_from_crafting: true type: "item" }]
+			title: "Сборочный участок техники"
+			x: -8.0d
+			y: 12.0d
+		}
+		{
+			dependencies: ["0000000000001095"]
+			description: ["Подготовь комплект ходовой и силовой установки: 8 стальных блоков, средний аккумулятор, крупный двигатель и две гусеницы. Эти детали используются при сборке тяжёлой техники."]
+			id: "0000000000001096"
+			icon: "superbwarfare:large_motor"
+			rewards: [{ id: "0000000000003096" type: "xp" xp: 20 }]
+			tasks: [
+				{ count: 8L id: "000000000000209D" item: "superbwarfare:steel_block" type: "item" }
+				{ id: "000000000000209E" item: "superbwarfare:medium_battery_pack" type: "item" }
+				{ id: "000000000000209F" item: "superbwarfare:large_motor" type: "item" }
+				{ count: 2L id: "00000000000020A0" item: "superbwarfare:track" type: "item" }
+			]
+			title: "Базовый комплект узлов"
+			x: -8.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["0000000000001096"]
+			description: ["Создай БМП-2 на Vehicle Assembling Table: 8 стальных блоков, средний модуль вооружения, средний аккумулятор, две гусеницы и крупный двигатель. После сборки разверни контейнер на открытой ровной площадке и подтверди выполнение."]
+			id: "0000000000001097"
+			icon: "superbwarfare:medium_armament_module"
+			rewards: [{ id: "0000000000003097" type: "xp" xp: 30 }]
+			tasks: [{ id: "00000000000020A1" type: "checkmark" }]
+			title: "Сборка БМП-2"
+			x: -12.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["0000000000001095"]
+			description: ["Собери LAV-150 Commando: 6 стальных блоков, лёгкий модуль вооружения, средний аккумулятор, четыре колеса и крупный двигатель. После сборки разверни машину на открытой площадке и подтверди выполнение."]
+			id: "0000000000001098"
+			icon: "superbwarfare:wheel"
+			rewards: [{ id: "0000000000003098" type: "xp" xp: 25 }]
+			tasks: [{ id: "00000000000020A2" type: "checkmark" }]
+			title: "Сборка LAV-150"
+			x: -4.0d
+			y: 16.0d
+		}
+		{
+			dependencies: ["0000000000001096"]
+			description: ["Собери Т-90А: 10 стальных блоков, тяжёлый модуль вооружения, два средних аккумулятора, две гусеницы и крупный двигатель. Для завершения собери танк на сборочном столе и разверни его на открытой площадке."]
+			id: "0000000000001099"
+			icon: "superbwarfare:heavy_armament_module"
+			rewards: [{ id: "0000000000003099" type: "xp" xp: 40 }]
+			tasks: [{ id: "00000000000020A3" type: "checkmark" }]
+			title: "Сборка основного танка"
+			x: -8.0d
+			y: 18.0d
+		}
+		{
+			dependencies: ["0000000000001097"]
+			description: ["Создай Vehicle Key, закрепи его за собой и проверь доступ к технике. Затем установи Charging Station на базе, чтобы обслуживать энергетические машины."]
+			id: "000000000000109A"
+			icon: "superbwarfare:vehicle_key"
+			rewards: [{ id: "000000000000309A" type: "xp" xp: 25 }]
+			tasks: [
+				{ id: "00000000000020A4" item: "superbwarfare:vehicle_key" type: "item" }
+				{ id: "00000000000020A5" item: "superbwarfare:charging_station" type: "item" }
+			]
+			title: "Обслуживание и защита техники"
+			x: -12.0d
+			y: 20.0d
 		}
 	]
 	title: "Военные объекты"
