@@ -13,6 +13,7 @@
       dependencies: ["0000000000001000"]
       description: ["Убей 10 обычных зомби. Избегай затяжного боя без укрытия и запасного оружия."]
       id: "0000000000001015"
+      icon: "minecraft:rotten_flesh"
       rewards: [{ id: "0000000000003015" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002015" entity: "minecraft:zombie" type: "kill" value: 10L }]
       title: "Первый контакт"
@@ -23,6 +24,7 @@
       dependencies: ["0000000000001015"]
       description: ["Собери 16 единиц гнилой плоти для изучения и дальнейшего использования."]
       id: "0000000000001016"
+      icon: "minecraft:rotten_flesh"
       rewards: [{ id: "0000000000003016" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002016" item: "minecraft:rotten_flesh" type: "item" count: 16L  }]
       title: "Сбор заражённых останков"
@@ -33,6 +35,7 @@
       dependencies: ["0000000000001015"]
       description: ["Скрафти железный нагрудник для защиты во время вылазок."]
       id: "0000000000001017"
+      icon: "minecraft:iron_chestplate"
       rewards: [{ id: "0000000000003017" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002017" item: "minecraft:iron_chestplate" type: "item"  only_from_crafting: true }]
       title: "Защита от укусов"
@@ -43,6 +46,7 @@
       dependencies: ["0000000000001015"]
       description: ["Убей 5 пауков и собери материалы для более опасных ночных вылазок."]
       id: "0000000000001018"
+      icon: "minecraft:spider_eye"
       rewards: [{ id: "0000000000003018" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002018" entity: "minecraft:spider" type: "kill" value: 5L }]
       title: "Ночная угроза"
@@ -53,6 +57,7 @@
       dependencies: ["0000000000001016"]
       description: ["Собери 8 бутылок для маркировки и хранения исследовательских образцов."]
       id: "0000000000001019"
+      icon: "minecraft:glass_bottle"
       rewards: [{ id: "0000000000003019" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002019" item: "minecraft:glass_bottle" type: "item" count: 8L  }]
       title: "Карантинный запас"
@@ -63,6 +68,7 @@
       dependencies: ["0000000000001018"]
       description: ["Доберись до Нижнего мира. Используй портал как проверку готовности к экспедициям в особо опасные области."]
       id: "000000000000101A"
+      icon: "minecraft:rotten_flesh"
       rewards: [{ id: "000000000000301A" type: "xp" xp: 5 }]
       tasks: [{ id: "000000000000201A" dimension: "minecraft:the_nether" type: "dimension" }]
       title: "Опасная зона"
@@ -73,6 +79,7 @@
       dependencies: ["000000000000101A"]
       description: ["Найди 4 стержня ифрита в Нижнем мире для создания продвинутых средств."]
       id: "000000000000101B"
+      icon: "minecraft:blaze_rod"
       rewards: [{ id: "000000000000301B" type: "xp" xp: 15 }]
       tasks: [{ id: "000000000000201B" item: "minecraft:blaze_rod" type: "item" count: 4L  }]
       title: "Материалы для исследования"
