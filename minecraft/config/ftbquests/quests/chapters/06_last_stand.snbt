@@ -13,6 +13,7 @@
       dependencies: ["0000000000001000"]
       description: ["Найди 8 алмазов для создания высокотехнологичного оборудования и прочного снаряжения."]
       id: "0000000000001023"
+      icon: "minecraft:diamond"
       rewards: [{ id: "0000000000003023" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002023" item: "minecraft:diamond" type: "item" count: 8L  }]
       title: "Алмазный резерв"
@@ -23,6 +24,7 @@
       dependencies: ["0000000000001023"]
       description: ["Скрафти эндер-сундук для доступа к важным запасам из удалённых точек."]
       id: "0000000000001024"
+      icon: "minecraft:ender_chest"
       rewards: [{ id: "0000000000003024" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002024" item: "minecraft:ender_chest" type: "item"  only_from_crafting: true }]
       title: "Эндер-хранилище"
@@ -33,6 +35,7 @@
       dependencies: ["0000000000001023"]
       description: ["Скрафти маяк для обозначения и защиты ключевой территории."]
       id: "0000000000001025"
+      icon: "minecraft:beacon"
       rewards: [{ id: "0000000000003025" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002025" item: "minecraft:beacon" type: "item"  only_from_crafting: true }]
       title: "Источник энергии маяка"
@@ -43,6 +46,7 @@
       dependencies: ["0000000000001023"]
       description: ["Собери 4 блока обсидиана для подготовки защищённого энергетического узла."]
       id: "0000000000001026"
+      icon: "minecraft:obsidian"
       rewards: [{ id: "0000000000003026" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002026" item: "minecraft:obsidian" type: "item" count: 4L  }]
       title: "Реакторная инфраструктура"
@@ -53,6 +57,7 @@
       dependencies: ["0000000000001024"]
       description: ["Найди или создай 2 незеритовых слитка для высокоуровневого снаряжения."]
       id: "0000000000001027"
+      icon: "minecraft:netherite_ingot"
       rewards: [{ id: "0000000000003027" type: "xp" xp: 5 }]
       tasks: [{ id: "0000000000002027" item: "minecraft:netherite_ingot" type: "item" count: 2L  }]
       title: "Запас прочности"
@@ -63,6 +68,7 @@
       dependencies: ["0000000000001024"]
       description: ["Скрафти шалкеровые ящики для транспортировки боеприпасов и ресурсов."]
       id: "0000000000001028"
+      icon: "minecraft:shulker_box"
       rewards: [{ id: "0000000000003028" type: "xp" xp: 15 }]
       tasks: [{ id: "0000000000002028" item: "minecraft:shulker_box" type: "item" count: 2L only_from_crafting: true }]
       title: "Мобильный резерв"
