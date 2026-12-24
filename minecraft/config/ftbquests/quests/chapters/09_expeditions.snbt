@@ -4,7 +4,7 @@
  description: ["Готовь дальние вылазки, исследуй опасные измерения и возвращайся с ресурсами. Цели разделены на самостоятельные направления: навигация, снабжение и разведка."]
  filename: "09_expeditions"
  group: ""
- icon: "superbwarfare:vehicle_key"
+ icon: "minecraft:map"
  id: "0000000000004008"
  order_index: 8
  quest_links: [ ]
