@@ -1,0 +1,154 @@
+
+[interaction]
+	#Show a short message above the hotbar when an order succeeds.
+	showOrderFeedback = true
+
+[overlay]
+	#Tint Superb Warfare's vehicle hover text by who is crewing it (RU / US / PMC).
+	factionColorsEnabled = true
+	#RU colour as six hex digits (RRGGBB), e.g. FF5555.
+	colorRu = "FF5555"
+	#US colour as six hex digits (RRGGBB), e.g. 5555FF.
+	colorUs = "5555FF"
+	#PMC colour as six hex digits (RRGGBB), e.g. 55FF55.
+	colorPmc = "55FF55"
+	#On AI helicopters, append the current attack phase to the hover name
+	#(approach, attack, break away, and so on).
+	heliShowRunPhase = true
+	#Show HUD notification banners (unit downed, vehicle destroyed, ammo out, and so on).
+	notificationsEnabled = true
+	#How many seconds each HUD notification ticket stays on screen before it slides away.
+	#Range: 1 ~ 30
+	notificationScreenSeconds = 5
+	#How many HUD notification tickets may show stacked at once (extras wait in a backlog).
+	#Range: 1 ~ 8
+	notificationMaxVisible = 3
+	#Play a radio click or squelch with each HUD notification.
+	radioNotificationSound = true
+	#Play random ambient radio traffic while you carry a handheld radio.
+	radioChatter = true
+	#Run voice heard over a handheld radio (Simple Voice Chat) through the radio effect.
+	radioVoiceEffect = true
+	#Play press-to-talk clicks at the start and end of radio voice transmissions.
+	radioVoiceClicks = true
+	#Push to talk voice orders (needs VoskLib and a speech model picked in its settings).
+	voiceOrdersEnabled = true
+	#Show what was heard while the voice order key is held, and the order it became.
+	voiceOrdersTranscript = true
+	#Words the recognizer is less sure of than this are ignored (0 keeps everything).
+	#Range: 0.0 ~ 1.0
+	voiceOrdersMinConfidence = 0.5
+	#Part of the name of the microphone to record voice orders from (the log lists them). Empty uses the system default.
+	voiceOrdersMicDevice = ""
+	#Play a radio key click when the voice order microphone opens and a click and squelch when it closes.
+	voiceOrdersCues = true
+	#Offer voice order setup on the title screen while VoskLib has no speech model.
+	voiceSetupPrompt = true
+	#With Simple Voice Chat, let other players hear you while you speak a voice order.
+	voiceOrdersTransmit = false
+	#With Simple Voice Chat, also take orders from what you say on a handheld radio, no key needed.
+	voiceOrdersOnRadio = false
+	#Desaturate only the PMC MICH DogTag UV to low-contrast grey (logo alpha kept).
+	helmetGrayscale = true
+	#On joining a world, print a chat tip on disabling SuperbWarfare's projectile chunk loading.
+	showLagTip = true
+
+[map]
+	#Show unit and vehicle markers on Xaero's World Map, and allow ordering from the map.
+	#You can also toggle this in-game with the map markers keybind.
+	mapMarkersEnabled = true
+	#In singleplayer, keep the world running while Xaero's map screen is open
+	#(otherwise the game pauses and markers go stale).
+	mapLive = true
+	#Draw vehicle-type icons on map markers.
+	mapShowIcons = true
+	#Draw a health bar under your own PMC vehicle markers.
+	mapShowHealthBar = true
+	#Draw an energy/fuel bar under your own PMC vehicle markers.
+	mapShowEnergyBar = true
+	#Developer overlay: battle-group commander marks, play names, and per-tank role tags.
+	#Leave off unless you are debugging AI command.
+	mapShowCommandDebug = false
+	#Also draw the map markers on Xaero's Minimap. Off still hides them all when
+	#mapMarkersEnabled (or its keybind) is off.
+	minimapMarkersEnabled = true
+	#Size of markers on the minimap, relative to the World Map.
+	#Range: 0.2 ~ 2.0
+	minimapIconScale = 0.6
+	#Draw standing orders, saved pathways and runways on the minimap.
+	minimapShowOverlays = true
+	#Pin your own units to the minimap's rim when they are out of range.
+	minimapEdgePins = true
+	#Hide Xaero's own radar icon for units that already have a marker (and their crews).
+	minimapHideRadarForMarked = true
+
+[compat]
+	#Coltan + GemRender only. Let rigid-parts models import with more than 256 bones.
+	#GemRender rejects them although the parts path never stores a palette index, so tracked
+	#hulls (T-90A, Bradley, M1A2, BMP-2 and others) fall back to SBW's slower renderer.
+	#Read when a model loads; reload resources after changing it.
+	gemrenderPartsPaletteLift = true
+	#Reuse each vehicle's dog tag icon texture until its pattern changes, instead of
+	#rebuilding and uploading it every frame.
+	dogTagIconCache = true
+	#Skip client-side collision for vehicles you are not riding while they are parked.
+	#The server stays authoritative; position still follows its updates.
+	vehicleRestSkip = true
+	#Beyond this many blocks, vehicles you are not riding skip client-side collision,
+	#follow server updates more tightly and refresh their slope tilt less often. 0 = off.
+	#Range: 0 ~ 1024
+	vehicleFarSimDistance = 48
+	#Do not start turret traverse sounds for vehicles farther than this many blocks. 0 = off.
+	#Range: 0 ~ 1024
+	vehicleTurnSoundDistance = 48
+	#Skip drawing SEM units that are outside the view. SEM draws every unit inside its
+	#render distance, including the ones behind the camera.
+	semUnitFrustumCull = true
+	#Without a shader pack, let third-person TaCZ guns without a scope join the normal
+	#entity batch instead of forcing a flush per gun and per attachment.
+	taczThirdPersonFlushSkip = true
+	#Write TaCZ gun and attachment cubes without per-vertex allocations. Same vertices.
+	taczFastCubeEmit = true
+	#Skip attachment models (scopes, grips, muzzles) on third-person guns beyond
+	#semAttachmentLodDistance. The gun itself is always drawn.
+	semAttachmentLod = true
+	#Distance in blocks for semAttachmentLod. 0 = off.
+	#Range: 0 ~ 1024
+	semAttachmentLodDistance = 48
+	#Skip Bedrock armor models on units beyond semArmorLodDistance.
+	semArmorLod = false
+	#Distance in blocks for semArmorLod. 0 = off.
+	#Range: 0 ~ 1024
+	semArmorLodDistance = 64
+
+[debug]
+	#Log ground vehicle pathing / shoreline probes.
+	groundPathingDebug = false
+	#Log ship pathing / depth probes.
+	shipPathingDebug = false
+	#General [sewv-diag] channels (targeting, scan, claim and so on).
+	sewvDiagDebug = false
+	#Helicopter combat / run-phase diagnosis (logs + overlay).
+	heliCombatDebug = false
+	#Helicopter flight-stack telemetry: one [sewv heli] line per hull per second
+	#(procedure, state, reference, errors, saturation). Server side; singleplayer reads this flag.
+	heliFlightDebug = false
+	#Fixed-wing combat / landing diagnosis (logs + client arcs).
+	planeCombatDebug = false
+	#Log mortar / Type-63 crew gates (why a tube is holding).
+	mortarDebugLogging = false
+	#Log the TaCZ to SBW damage translation for every translated hit.
+	ballisticTranslationDebug = false
+	#Log refused orders. On by default, and silent until something fails.
+	orderFailureDebug = true
+	#Render spawn_probe blocks with the barrier placeholder texture.
+	showSpawnProbes = false
+	#Log cover-cache bake and per-crew posture.
+	individualTacticsDebug = false
+	#Log battle groups, plays, per-crew roles/destinations and idle formation clusters.
+	collectiveAiDebug = false
+	#Log each ground crew's utility decision (plan, scores, blocked actions, tasked role).
+	individualAiDebug = false
+	#FOB route, assign, resupply, and stale-state logging.
+	fobDebug = false
+

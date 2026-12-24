@@ -1,0 +1,208 @@
+
+#MH Warfare server-authoritative settings.
+#Changes to SERVER config are world-specific and should be made while the world is stopped.
+[oil]
+	#Blocks per field cell. Fixed when a world is first surveyed.
+	#Range: 96 ~ 2048
+	fieldSpacing = 1500
+	#Reserve multiplier in percent for deposits not yet tapped.
+	#Range: 1 ~ 1000
+	reservePercent = 100
+	#Range: 1 ~ 600
+	litresPerMinute = 30
+	#Seconds per 100 L batch and one coal.
+	#Range: 1 ~ 1200
+	refiningSeconds = 60
+
+[vehicles]
+	#REALISTIC: separate driver and gunner cameras.
+	#SEMI_REALISTIC: driver also has the turret camera.
+	#ARCADE: shared camera access, automatic parking release and assisted driving.
+	#Allowed Values: REALISTIC, SEMI_REALISTIC, ARCADE
+	bmp2ControlMode = "SEMI_REALISTIC"
+	#Bradley crew controls. Gunner takes priority over the driver.
+	#Allowed Values: REALISTIC, SEMI_REALISTIC, ARCADE
+	bradleyControlMode = "SEMI_REALISTIC"
+	#Bradley impact wear multiplier, excluding driving collisions.
+	#Range: 0.0 ~ 4.0
+	bradleyWearScale = 1.0
+	#Multiplier for BMP-2 game impact wear. Does not affect driving collisions.
+	#Range: 0.0 ~ 4.0
+	bmp2WearScale = 1.0
+
+[ballistics]
+	#Use the shared drone weather/gust wind field for every infantry cartridge. X/Z below add a constant m/s offset.
+	ballisticUseWorldWind = true
+	#Uniform server wind in m/s. Positive X east, positive Z south. All bullets use relative air velocity.
+	#Range: -40.0 ~ 40.0
+	wind_x_mps = 0.0
+	#Range: -40.0 ~ 40.0
+	wind_z_mps = 0.0
+	#57-T-181 estimates; not confirmed factory measurements. Snapshotted for each shot.
+	#Range: 2.0 ~ 10.0
+	pm_tracer_mass_g = 6.1
+	#Range: 150.0 ~ 335.0
+	pm_tracer_muzzle_mps = 315.0
+	#Range: 0.5 ~ 2.0
+	pm_tracer_drag_scale = 1.0
+	#Range: 0.0 ~ 100.0
+	pm_tracer_ignition_min_m = 0.0
+	#Range: 0.0 ~ 100.0
+	pm_tracer_ignition_max_m = 5.0
+	#Range: 110.0 ~ 400.0
+	pm_tracer_end_m = 180.0
+	#Chance per burning impact on mhwarfare:tracer_ignitable. Zero disables block ignition.
+	#Range: 0.0 ~ 0.05
+	tracer_ignition_chance = 0.01
+
+[remote_view]
+	#Allow long-range drone Remote View sessions.
+	enabled = true
+	#Hard upper limit for every Remote View source.
+	#The visible window is (radius * 2 + 1) chunks wide.
+	#Range: 2 ~ 20
+	maximumRadiusChunks = 19
+	#Maximum simultaneous Remote View observers on one server.
+	#Range: 1 ~ 32
+	maximumConcurrentSessions = 4
+	#Normal maximum number of new remote chunks streamed per session per tick.
+	#Range: 1 ~ 32
+	chunksPerTick = 5
+	#Temporary chunk burst while a new Remote View session starts.
+	#Range: 1 ~ 64
+	bootstrapChunksPerTick = 9
+	#Normal per-session CPU-time budget for chunk streaming.
+	#Range: 1 ~ 50
+	streamBudgetMilliseconds = 5
+	#Per-session CPU-time budget during initial bootstrap.
+	#Range: 1 ~ 75
+	bootstrapBudgetMilliseconds = 9
+	#How often vanilla entity tracking is refreshed for a remote observer.
+	#Range: 2 ~ 100
+	entityRefreshTicks = 10
+	#Requested cadence for MH Warfare entity corrections.
+	#Moving Remote View entities are runtime-capped to two ticks
+	#so old world configs cannot reintroduce one-second stepping.
+	#Range: 1 ~ 20
+	modEntityCorrectionTicks = 1
+
+[controls]
+	#Failsafe timeout after the last valid control packet.
+	#Stale commands are neutralized instead of remaining held after focus loss or disconnect.
+	#Range: 4 ~ 60
+	inputTimeoutTicks = 12
+	#Server-side safety limit for control packets from one player.
+	#Range: 20 ~ 100
+	maximumPacketsPerSecond = 40
+
+[voice]
+	#Enable proximity voice and radio routing.
+	enabled = true
+	#Maximum accepted voice packets per player per second.
+	#Range: 8 ~ 60
+	maximumPacketsPerSecond = 24
+	#Server-wide multiplier for whisper/normal/shout ranges.
+	#Range: 0.25 ~ 2.0
+	proximityRangeMultiplier = 1.0
+	#Allow nearby players to hear a received handheld radio through its loudspeaker.
+	radioSpeakerLeak = true
+	#Maximum distance at which a handheld radio loudspeaker can be heard.
+	#Range: 0.5 ~ 12.0
+	radioSpeakerLeakRangeBlocks = 3.25
+
+[electronic_warfare]
+	#Master switch for server-side EW station and jamming simulation.
+	enabled = true
+	#Ticks between full drone signal graph recalculations.
+	#Range: 1 ~ 40
+	signalUpdateIntervalTicks = 5
+	#Ticks between EW HUD snapshots sent to drone owners.
+	#Range: 2 ~ 100
+	clientSyncIntervalTicks = 10
+	#Lifetime of quantized EW field-query cache entries.
+	#Range: 0 ~ 40
+	queryCacheTicks = 5
+	#Hard safety limit for simultaneously published active EW stations.
+	#Range: 1 ~ 512
+	maximumActiveStations = 64
+	#Maximum effective radius of one ground EW station.
+	#Range: 32 ~ 2048
+	jammerMaxRangeBlocks = 320
+	#Multiplier applied to ground EW station FE consumption.
+	#Range: 0.1 ~ 10.0
+	jammerPowerConsumptionMultiplier = 1.0
+	#When true, EW stations jam every matching channel.
+	#When false, a station ignores links whose two endpoints belong to its owner or scoreboard team.
+	jammerAffectsFriendlyUnits = true
+	#Allow RADIO and BROADBAND modes to affect handheld radios.
+	enableRadioJamming = true
+	#Allow VIDEO LINK and BROADBAND modes to affect FPV video and telemetry.
+	enableVideoJamming = true
+	#Allow DRONE CONTROL and BROADBAND modes to affect control commands.
+	enableControlJamming = true
+	#Signal loss fraction applied for each covered endpoint.
+	#Range: 0.0 ~ 0.9
+	terrainSignalLoss = 0.28
+	#Base signal loss fraction for a solid obstruction; scaled by loaded local penetration depth so thin walls attenuate less than deep terrain/cave rock.
+	#Range: 0.0 ~ 0.95
+	buildingSignalLoss = 0.42
+
+[relay]
+	#Hard maximum range of an airborne SYCH-1 relay module.
+	#Range: 256 ~ 50000
+	relayMaxRangeBlocks = 33000
+	#Maximum simultaneous drone routes assigned to one airborne relay.
+	#Range: 1 ~ 64
+	relayMaxConnections = 8
+	#Additional electrical load while the SYCH-1 relay module is enabled.
+	#Range: 0.0 ~ 1000.0
+	relayPowerConsumptionWatts = 80.0
+
+[failsafe]
+	#Allowed Values: CONTINUE_ROUTE, HOLD_HEADING
+	sych1 = "CONTINUE_ROUTE"
+	#Allowed Values: HOVER, RETURN_TO_CONTROLLER
+	mavic = "HOVER"
+	#Allowed Values: EMERGENCY_DROP, HOLD_LAST_COMMAND
+	wildHornets = "EMERGENCY_DROP"
+	#Allowed Values: HOVER, CONTROLLED_DESCENT
+	babaYaga = "HOVER"
+	#Allowed Values: CONTINUE_GUIDANCE, HOLD_HEADING
+	p1Sun = "CONTINUE_GUIDANCE"
+
+[balance]
+	#Global multiplier for drone battery consumption.
+	#Range: 0.25 ~ 3.0
+	globalBatteryDrainMultiplier = 1.0
+	#Global multiplier applied to component damage received by drones.
+	#Range: 0.25 ~ 4.0
+	globalDamageTakenMultiplier = 1.0
+	#Additional speed multiplier for Baba Yaga only.
+	#Range: 0.5 ~ 1.5
+	babaYagaSpeedMultiplier = 1.0
+	#Multiplier for direct FPV impact/warhead damage against drones.
+	#Range: 0.25 ~ 3.0
+	fpvImpactDamageMultiplier = 1.0
+
+#Explosion damage to Minecraft blocks. Windows use their own shatter rules.
+[fp1_impact]
+	#Allow small drones and light explosive rounds to break nearby blocks.
+	#Covers FPV kits, Hornet, Lancet, KUB-BLA, Molniya-1, P1-SUN, Sting, Alexa Spatium, Mavic and Baba Yaga payloads.
+	#FPV hits can break one block. Baba Yaga drops can break the block below and up to four adjacent blocks.
+	smallDronesAndShellsBlockDestruction = false
+	#Allow large drones, missiles, and heavy bombs to damage terrain.
+	#Also controls the terrain damage from heavy vehicle explosions.
+	blockDestruction = true
+	#Gameplay-only crater radius for the legacy FP-1/Geran-2 heavy impact path.
+	#This is a Minecraft tuning value, not a real explosive-equivalence model.
+	#Range: 2 ~ 16
+	blockDestructionRadiusBlocks = 8
+	#FP-5 Minecraft crater radius; game tuning, not a real explosive-equivalence value.
+	#Uses the same loaded-only block queue and global block-removal budget.
+	#Range: 8 ~ 20
+	fp5BlockDestructionRadiusBlocks = 14
+	#Global server budget for blast block updates per tick across both settings.
+	#Lower values reduce block-update spikes when several impacts happen together.
+	#Range: 8 ~ 512
+	blockDestructionBlocksPerTick = 96
+

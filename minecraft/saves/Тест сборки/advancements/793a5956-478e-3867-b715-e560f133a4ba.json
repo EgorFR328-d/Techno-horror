@@ -1,7 +1,7 @@
 {
-  "tacz:craft_first_gun": {
+  "mekanism:root": {
     "criteria": {
-      "obtain": "2026-12-23 20:13:15 +0900"
+      "automatic": "2026-12-23 20:12:38 +0900"
     },
     "done": true
   },
@@ -11,15 +11,26 @@
     },
     "done": true
   },
-  "minecraft:recipes/transportation/cherry_boat": {
+  "tacz:root": {
     "criteria": {
-      "in_water": "2026-12-23 20:12:45 +0900"
+      "auto": "2026-12-23 20:12:42 +0900"
     },
     "done": true
   },
-  "mekanism:root": {
+  "minecraft:adventure/adventuring_time": {
     "criteria": {
-      "automatic": "2026-12-23 20:12:38 +0900"
+      "minecraft:beach": "2026-12-24 00:03:40 +0900",
+      "minecraft:river": "2026-12-24 00:05:20 +0900",
+      "minecraft:forest": "2026-12-23 20:12:42 +0900",
+      "minecraft:desert": "2026-12-23 20:13:18 +0900",
+      "minecraft:meadow": "2026-12-23 22:07:48 +0900",
+      "minecraft:plains": "2026-12-23 22:07:12 +0900"
+    },
+    "done": false
+  },
+  "minecraft:recipes/transportation/cherry_boat": {
+    "criteria": {
+      "in_water": "2026-12-23 20:12:45 +0900"
     },
     "done": true
   },
@@ -29,33 +40,15 @@
     },
     "done": true
   },
-  "tacz:root": {
-    "criteria": {
-      "auto": "2026-12-23 20:12:42 +0900"
-    },
-    "done": true
-  },
   "minecraft:recipes/transportation/acacia_boat": {
     "criteria": {
       "in_water": "2026-12-23 20:12:45 +0900"
     },
     "done": true
   },
-  "minecraft:adventure/root": {
-    "criteria": {
-      "killed_something": "2026-12-23 20:14:13 +0900"
-    },
-    "done": true
-  },
   "minecraft:recipes/transportation/jungle_boat": {
     "criteria": {
       "in_water": "2026-12-23 20:12:45 +0900"
-    },
-    "done": true
-  },
-  "tacz:times_changed": {
-    "criteria": {
-      "kill": "2026-12-23 20:14:13 +0900"
     },
     "done": true
   },
@@ -83,16 +76,58 @@
     },
     "done": true
   },
-  "minecraft:adventure/adventuring_time": {
-    "criteria": {
-      "minecraft:forest": "2026-12-23 20:12:42 +0900",
-      "minecraft:desert": "2026-12-23 20:13:18 +0900"
-    },
-    "done": false
-  },
   "minecraft:recipes/transportation/dark_oak_boat": {
     "criteria": {
       "in_water": "2026-12-23 20:12:45 +0900"
+    },
+    "done": true
+  },
+  "tacz:craft_first_gun": {
+    "criteria": {
+      "obtain": "2026-12-23 20:13:15 +0900"
+    },
+    "done": true
+  },
+  "minecraft:adventure/root": {
+    "criteria": {
+      "killed_something": "2026-12-23 20:14:13 +0900"
+    },
+    "done": true
+  },
+  "tacz:times_changed": {
+    "criteria": {
+      "kill": "2026-12-23 20:14:13 +0900"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_all_mobs": {
+    "criteria": {
+      "minecraft:skeleton": "2026-12-24 00:07:08 +0900",
+      "minecraft:spider": "2026-12-24 00:06:24 +0900"
+    },
+    "done": false
+  },
+  "superbwarfare:main/super_container": {
+    "criteria": {
+      "0": "2026-12-24 00:04:27 +0900"
+    },
+    "done": true
+  },
+  "man:feelingwatched": {
+    "criteria": {
+      "feelingwatched_0": "2026-12-24 00:02:04 +0900"
+    },
+    "done": true
+  },
+  "minecraft:adventure/kill_a_mob": {
+    "criteria": {
+      "minecraft:spider": "2026-12-24 00:06:24 +0900"
+    },
+    "done": true
+  },
+  "superbwarfare:main/root": {
+    "criteria": {
+      "0": "2026-12-24 00:01:52 +0900"
     },
     "done": true
   },

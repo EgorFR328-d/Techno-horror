@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "stickDeadZone": 0.12,
+  "triggerDeadZone": 0.05,
+  "flightExpo": 0.32,
+  "cameraExpo": 0.22,
+  "flightSensitivity": 1.0,
+  "cameraSensitivity": 0.78,
+  "axisRisePerTick": 0.22,
+  "axisFallPerTick": 0.3,
+  "wildHornetsThrottleRatePerTick": 0.015,
+  "p1SunThrottleRatePerTick": 0.018,
+  "invertFlightPitch": false,
+  "invertCameraPitch": false,
+  "invertRoll": false,
+  "invertYaw": false
+}
