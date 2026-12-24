@@ -60,7 +60,7 @@
 			dependencies: ["000000000000100E"]
 			description: ["Найди огнестрельное оружие TaCZ в военном хранилище или другом источнике добычи."]
 			id: "0000000000001012"
-			icon: "tacz:modern_kinetic_gun"
+			icon: "minecraft:crossbow"
 			rewards: [{ id: "0000000000003012" type: "xp" xp: 5 }]
 			tasks: [{ id: "0000000000002012" item: "tacz:modern_kinetic_gun" type: "item" }]
 			title: "Найденное вооружение"
@@ -71,7 +71,7 @@
 			dependencies: ["0000000000001012"]
 			description: ["Найди или подготовь 32 единицы боеприпасов TaCZ."]
 			id: "0000000000001013"
-			icon: "tacz:ammo"
+			icon: "minecraft:gunpowder"
 			rewards: [{ id: "0000000000003013" type: "xp" xp: 5 }]
 			tasks: [{ count: 32L id: "0000000000002013" item: "tacz:ammo" type: "item" }]
 			title: "Боеприпасы к оружию"
