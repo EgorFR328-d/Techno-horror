@@ -34,7 +34,7 @@
 			dependencies: ["0000000000001095"]
 			description: ["Подготовь детали для первого служебного пикапа Sodayo TenEven9: 2 стальных блока, сундук, средний аккумулятор, 4 колеса и крупный двигатель. Все компоненты загружаются в Vehicle Assembling Table."]
 			id: "0000000000001097"
-			icon: "superbwarfare:large_motor"
+			icon: "superbwarfare:steel_block"
 			rewards: [{ id: "0000000000003097" type: "xp" xp: 20 }]
 			tasks: [
 				{ count: 2L id: "00000000000020A8" item: "superbwarfare:steel_block" type: "item" }
@@ -51,7 +51,7 @@
 			dependencies: ["0000000000001097", "0000000000001096"]
 			description: ["Собери Sodayo TenEven9 Pickup через меню Vehicle Assembling Table. Полученный контейнер вынеси на ровную открытую площадку и раскрой Crowbar. После появления машины отметь задание."]
 			id: "0000000000001098"
-			icon: "superbwarfare:container"
+			icon: "superbwarfare:vehicle_assembling_table"
 			rewards: [{ id: "0000000000003098" type: "xp" xp: 30 }]
 			tasks: [{ id: "00000000000020AD" type: "checkmark" }]
 			title: "Первый транспорт"
@@ -95,7 +95,7 @@
 			dependencies: ["0000000000001098", "0000000000001099"]
 			description: ["Подготовь более защищённую машину LAV-150 Commando: 6 стальных блоков, лёгкий модуль вооружения, средний аккумулятор, 4 колеса и крупный двигатель. Собери её на столе и разверни на твёрдой открытой площадке."]
 			id: "000000000000109C"
-			icon: "superbwarfare:light_armament_module"
+			icon: "superbwarfare:steel_block"
 			rewards: [{ id: "000000000000309C" type: "xp" xp: 35 }]
 			tasks: [
 				{ count: 6L id: "00000000000020B1" item: "superbwarfare:steel_block" type: "item" }
@@ -112,7 +112,7 @@
 			dependencies: ["000000000000109C"]
 			description: ["Проведи контрольный выезд на LAV-150: проверь движение, торможение, переключение мест экипажа и работу вооружения. Верни машину на базу и отметь испытание."]
 			id: "000000000000109D"
-			icon: "superbwarfare:container"
+			icon: "superbwarfare:vehicle_assembling_table"
 			rewards: [{ id: "000000000000309D" type: "xp" xp: 25 }]
 			tasks: [{ id: "00000000000020B6" type: "checkmark" }]
 			title: "Полевые испытания"
